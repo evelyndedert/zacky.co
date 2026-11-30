@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Choosing a Health Plan When Your Child Has Special Needs (Michigan) · Kara Dedert</title>
+  <meta name="description" content="A simple, personal guide from Kara Dedert for Michigan parents: answer 3 plain questions in ChatGPT or Claude (or read the 1-page chart) to compare health plans alongside waivers, Medicaid, TEFRA/HCC, and CSHCS.">
+  <meta property="og:title" content="Choosing a Health Plan When Your Child Has Special Needs (Michigan)">
+  <meta property="og:description" content="Stop combing through twenty tabs at 10 p.m. Answer 3 plain questions in ChatGPT or Claude (or check the 9-program Michigan chart) in 10 minutes. Free guide by Kara Dedert.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --ink: #222222;
+      --muted: #666666;
+      --light-ink: #888888;
+      --accent: #7A2432;
+      --accent-dark: #5E1B26;
+      --accent-soft: #FBF5F6;
+      --accent-border: #E8CFD3;
+      --subtle: #F7F7F7;
+      --line: #E6E6E6;
+      --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --serif: 'Lora', Georgia, Cambria, serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 18px;
+      line-height: 1.7;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:hover { color: var(--accent-dark); }
+    a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .masthead { background: #FFFFFF; }
+    .masthead-inner {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .author-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .author-top img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+    .author-meta {
+      font-family: var(--sans);
+      line-height: 1.25;
+    }
+    .author-meta strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .author-meta span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 1;
+      padding: 11px 16px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      color: #FFFFFF;
+    }
+    .btn-sm { padding: 9px 14px; font-size: 13px; }
+
+    .page {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 40px 22px 80px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--sans);
+      color: var(--ink);
+      margin: 0;
+      letter-spacing: -0.022em;
+    }
+    h1 {
+      font-size: clamp(28px, 4.5vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      font-family: var(--sans);
+      font-size: 16px;
+      color: var(--muted);
+      margin: 0 0 28px;
+      line-height: 1.45;
+    }
+
+    .letter p { margin: 0 0 18px; }
+
+    /* Simple "How to use this" box */
+    .ways-box {
+      margin: 26px 0;
+      padding: 22px 24px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 8px;
+    }
+    .ways-box h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .ways-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 13px;
+      font-size: 16.5px;
+      line-height: 1.56;
+    }
+    .ways-list li strong {
+      font-family: var(--sans);
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    /* Outline */
+    .outline-block {
+      margin: 28px 0;
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .outline-block h2 {
+      font-size: 13.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .outline-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+      font-family: var(--sans);
+      font-size: 15.5px;
+    }
+    .outline-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .outline-links a:hover { text-decoration: underline; }
+    .outline-links span {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 14.5px;
+    }
+
+    /* Signature & Zacky Feature Card */
+    .signoff { margin: 24px 0 22px; }
+    .signoff-name {
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: 18px;
+      margin: 14px 0 0;
+    }
+
+    .zacky-ad {
+      margin: 0 0 42px;
+      padding: 22px 24px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 12px;
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 20px;
+      align-items: center;
+    }
+    .zacky-ad-photo {
+      width: 96px;
+      height: 104px;
+      border-radius: 9px;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+      border: 1px solid var(--accent-border);
+    }
+    .zacky-ad-kicker {
+      font-family: var(--sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 6px;
+    }
+    .zacky-ad-copy {
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ink);
+      margin: 0 0 14px;
+    }
+    .zacky-ad-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+      font-family: var(--sans);
+      font-size: 13.5px;
+    }
+    .zacky-ad-cta {
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 140ms ease;
+    }
+    .zacky-ad-cta:hover {
+      background: var(--accent-dark);
+      color: #FFFFFF;
+    }
+    .zacky-reviews-link {
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .zacky-reviews-link .rev-text {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .zacky-reviews-link:hover .rev-text {
+      color: var(--accent);
+    }
+    .zacky-reviews-link .stars {
+      color: #B7791F;
+      letter-spacing: 1px;
+      margin-right: 3px;
+    }
+    .zacky-email-link {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 560px) {
+      .zacky-ad {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 18px;
+      }
+      .zacky-ad-photo {
+        width: 76px;
+        height: 76px;
+      }
+    }
+
+    /* Reference Chapters Behind the Letter */
+    .behind-heading {
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--light-ink);
+      margin: 44px 0 14px;
+    }
+
+    details.chapter {
+      border-top: 1px solid var(--line);
+      padding: 18px 0;
+    }
+    details.chapter:last-of-type { border-bottom: 1px solid var(--line); }
+    details.chapter summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      font-family: var(--sans);
+    }
+    details.chapter summary::-webkit-details-marker { display: none; }
+    .ch-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    details.chapter summary:hover .ch-title { color: var(--accent); }
+    .ch-toggle {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    details.chapter[open] .ch-toggle::after { content: "Hide"; }
+    details.chapter:not([open]) .ch-toggle::after { content: "Open"; }
+
+    .ch-body {
+      padding-top: 18px;
+      font-size: 16.5px;
+      line-height: 1.65;
+    }
+    .ch-body p { margin: 0 0 14px; }
+    .ch-body h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 22px 0 8px;
+    }
+    .ch-body ul, .ch-body ol {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+    .ch-body li { margin-bottom: 8px; }
+
+    /* Prompt Box */
+    .prompt-wrap {
+      background: var(--subtle);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      margin: 16px 0 18px;
+      overflow: hidden;
+    }
+    .prompt-bar {
+      padding: 10px 14px;
+      background: #F0F0F0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--sans);
+    }
+    .prompt-tabs { display: inline-flex; gap: 6px; }
+    .p-tab {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .p-tab[aria-selected="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: var(--accent-dark); }
+    .copy-btn.copied { background: #236B48; border-color: #236B48; }
+    .prompt-wrap pre {
+      margin: 0;
+      padding: 16px;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.56;
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: #222222;
+    }
+
+    /* Checklist */
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 8px 0;
+      cursor: pointer;
+    }
+    .check-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 5px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .check-row.done span {
+      text-decoration: line-through;
+      color: var(--light-ink);
+    }
+
+    /* Program List */
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 10px 0 16px;
+    }
+    .f-pill {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .f-pill[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .prog-item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .prog-item:last-child { border-bottom: 0; }
+    .prog-item[hidden] { display: none; }
+    .prog-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .prog-head h4 { font-size: 16.5px; font-weight: 700; }
+    .prog-tag {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .prog-meta {
+      margin: 6px 0 0;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .prog-meta b { color: var(--ink); font-family: var(--sans); font-size: 13.5px; }
+
+    footer {
+      margin-top: 52px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--light-ink);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      body { font-size: 17px; }
+      .masthead-inner { padding: 14px 18px; }
+      .page { padding: 28px 18px 64px; }
+      .ways-box { padding: 18px; }
+      .ch-title { font-size: 17px; }
+    }
+
+    @media print {
+      .btn, .filter-pills, .prompt-tabs, .copy-btn, .ch-toggle { display: none !important; }
+      details.chapter { open: true; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="author-top" href="https://zacky.co">
+        <img src="../images/kara.jpg" alt="Kara Dedert">
+        <div class="author-meta">
+          <strong>Kara Dedert</strong>
+          <span>Grand Rapids, MI · kara@zacky.co</span>
+        </div>
+      </a>
+      <a class="btn btn-primary btn-sm" href="michigan-special-needs-health-guide.pdf" download>
+        Sort My Plan Options (PDF)
+      </a>
+    </div>
+  </header>
+
+  <main class="page">
+    <h1>Choosing a Health Plan When Your Child Has Special Needs (Michigan)</h1>
+    <p class="subtitle">How to sort your options in 10 minutes instead of sitting with twenty tabs open at 10 p.m.</p>
+
+    <div class="letter">
+      <p>Hi there,</p>
+
+      <p>If you are raising a child with special needs in Michigan, you already carry enough in your head. When health-plan season rolls around, the standard advice ("just pick the lowest deductible") can actually point families like ours to the most expensive plan on the page. When Medicaid, a waiver, or CSHCS picks up your child's share of the bill, someone else may be meeting that deductible for you early in the year.</p>
+
+      <p>I put this together so you don't have to comb through state manuals and insurance PDFs to get a straight answer. <strong>You do not need to read all the pages behind this note.</strong> Pick whichever option fits what you already use:</p>
+    </div>
+
+    <div class="ways-box">
+      <h2>How to use this (pick one)</h2>
+      <ul class="ways-list">
+        <li>
+          <strong>1. If you use Claude or ChatGPT (~10 minutes, zero setup):</strong> Download <a href="michigan-special-needs-health-guide.pdf" download>this PDF</a>, drop it into <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> or <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a> alongside screenshots or a PDF of your plan chart, and paste the helper in <a href="#part-1" data-open="part-1">Part 1</a>. Nothing to fill out in advance: it asks you <strong>3 plain questions</strong> and hands back a clean, printable one-page summary for your family, including what can wait until later.
+        </li>
+        <li>
+          <strong>2. If you use Google Gemini:</strong> Use Gemini only if you have Google AI Pro and switch the model menu to <strong>Deeper Analysis (Neon)</strong> (free Gemini uses a lighter model that cuts corners on deductible math).
+        </li>
+        <li>
+          <strong>3. If you don't use AI at all (5 minutes):</strong> Skip straight to the <a href="#part-2" data-open="part-2">7 questions for HR &amp; your insurer</a> and the <a href="#part-3" data-open="part-3">9 Michigan programs list</a>. Two of those Michigan programs don't count parents' income at all, and you can apply any time of year.
+        </li>
+      </ul>
+    </div>
+
+    <div class="outline-block">
+      <h2>What's behind this note (open only what you need)</h2>
+      <ul class="outline-links">
+        <li><a href="#part-1" data-open="part-1">Part 1 · The 3-Question Plan Helper (Claude or ChatGPT)</a> <span>(nothing to edit, just copy &amp; paste)</span></li>
+        <li><a href="#part-2" data-open="part-2">Part 2 · 7 Questions to Ask HR &amp; Member Services</a> <span>(tappable phone checklist)</span></li>
+        <li><a href="#part-3" data-open="part-3">Part 3 · All 9 Michigan Programs in One Place</a> <span>(waivers, TEFRA/HCC, CSHCS, Medicaid)</span></li>
+        <li><a href="#part-4" data-open="part-4">Part 4 · Buying Your Own Plan on HealthCare.gov</a> <span>(skip if you have employer coverage)</span></li>
+        <li><a href="#part-5" data-open="part-5">Part 5 · Optional: Save It All Year + Official Sources</a> <span>(Claude, ChatGPT, or Gemini Neon)</span></li>
+      </ul>
+    </div>
+
+    <div class="signoff">
+      <p style="margin:0;">Navigating these decisions is always time-consuming and a bit overwhelming, yet they affect so much of your family's coverage and benefits in the year ahead. I hope this makes the whole process a little easier.</p>
+      <p class="signoff-name">Kara Dedert</p>
+    </div>
+
+    <aside class="zacky-ad" aria-label="About Zacky">
+      <img class="zacky-ad-photo" src="../images/kara.jpg" alt="Kara Dedert, Founder of Zacky">
+      <div>
+        <p class="zacky-ad-kicker">About Zacky · Grand Rapids, Michigan</p>
+        <p class="zacky-ad-copy"><strong>Kara Dedert</strong> is based in Grand Rapids and leads <a href="https://zacky.co" target="_blank" rel="noopener">Zacky</a>, helping executives, owner-led businesses, and organizations clear bottlenecks, redesign how work moves, and put practical AI and working systems in place so leaders have room to lead.</p>
+        <div class="zacky-ad-actions">
+          <a class="zacky-ad-cta" href="https://zacky.co/#conversation" target="_blank" rel="noopener">Work with Zacky &#8599;</a>
+          <a class="zacky-reviews-link" href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span class="rev-text">Read Google reviews</span> &#8599;</a>
+          <a class="zacky-email-link" href="mailto:kara@zacky.co">kara@zacky.co</a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="behind-heading">Behind This Note</div>
+
+    <!-- PART 1 -->
+    <details class="chapter" id="part-1" open>
+      <summary>
+        <span class="ch-title">Part 1 · The 3-Question Plan Helper (Claude or ChatGPT)</span>
+        <span class="ch-toggle"></span>
+      </summary>
+      <div class="ch-body">
+        <p><strong>Why the math often flips:</strong> Suppose Plan A is a high-deductible plan with an HSA ($3,000/yr premium, $8,000 shared family out-of-pocket max) and Plan B is a PPO ($1,500/yr premium, $14,000 family max with per-person caps). If secondary coverage helps fill Plan A's shared family max early in the year, Plan B's only edge is $1,500 in premium, while Plan A's HSA tax savings (up to $9,000 pre-tax in 2027) and lower family ceiling beat it.</p>
+        <p><strong>How to run yours in 10 minutes:</strong> Open <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a> or <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a>, attach <a href="michigan-special-needs-health-guide.pdf" download>this Guide PDF</a> plus screenshots or a PDF of your plan comparison chart (crop out Social Security or ID numbers first), and paste the helper below. You don't have to fill in any brackets first; it will ask you 3 simple questions and build your one-page summary.</p>
+
+        <div class="prompt-wrap">
+          <div class="prompt-bar">
+            <div class="prompt-tabs" role="tablist">
+              <button class="p-tab" type="button" aria-selected="true" data-prompt="employer">Employer Plan</button>
+              <button class="p-tab" type="button" aria-selected="false" data-prompt="marketplace">Buying Own Plan</button>
+            </div>
+            <button class="copy-btn" type="button" id="copy-main">Sort My Plans (Copy)</button>
+          </div>
+          <pre id="main-prompt">I'm a Michigan parent of a child with special needs. I've attached this Michigan coverage guide and my health plan options (or I'll upload them next).
+
+Please do NOT dump a long wall of text yet. Ask me just 3 short, plain-English questions in one message so I can reply once:
+1. Who is covered in our family (ages), and which Michigan programs from the guide is my child already on (such as a waiver, Medicaid, Home Care Children's, CSHCS, or none yet)?
+2. Roughly what care does my child use in a year (specialists, hospital, therapies, equipment, nursing), and do their bills usually hit our deductible early?
+3. How often am I paid (for paycheck math), does my employer put money into an HSA, and roughly what tax bracket are we in?
+
+Once I answer:
+1. Compare every plan side by side: yearly premium + likely family out-of-pocket (checking whether deductibles and out-of-pocket maximums are shared across the family or capped per person, and flagging whether secondary payments count) - HSA or FSA tax savings.
+2. Point out any Michigan program in the attached guide (such as Home Care Children's / TEFRA or CSHCS) worth asking about.
+3. Tell me in 2 plain sentences what would change your answer.
+4. Create a calm, printable one-page "Our Family Coverage Sheet" (use an Artifact in Claude or Canvas in ChatGPT, clean white paper style, zero dark-mode dashboard look) with:
+   - Which plan wins for our family and why, in plain numbers
+   - The 3-4 exact questions to confirm with HR or member services before locking it in
+   - A "Can Wait" box listing what I do NOT need to solve tonight (like future renewals or age-18/21 transitions), ending with a reminder to close the laptop and take my evening back.</pre>
+        </div>
+      </div>
+    </details>
+
+    <!-- PART 2 -->
+    <details class="chapter" id="part-2">
+      <summary>
+        <span class="ch-title">Part 2 · 7 Questions for HR &amp; Member Services</span>
+        <span class="ch-toggle"></span>
+      </summary>
+      <div class="ch-body">
+        <p>Tap items off while you're on the phone (saved only on your device):</p>
+        <h3>Ask HR or your benefits line</h3>
+        <label class="check-row"><input type="checkbox" data-check="q1"><span>Is our plan <strong>self-funded or fully insured</strong>? (Michigan's 2012 autism mandate applies to individual and fully insured plans, not self-funded ERISA plans.)</span></label>
+        <label class="check-row"><input type="checkbox" data-check="q2"><span>Are the <strong>family deductible and family out-of-pocket max</strong> shared across the whole family, or capped per person (<em>embedded</em>)?</span></label>
+        <label class="check-row"><input type="checkbox" data-check="q3"><span>Does the employer put money into the <strong>HSA</strong>, and on what schedule?</span></label>
+
+        <h3>Ask each plan's member services</h3>
+        <label class="check-row"><input type="checkbox" data-check="q4"><span>Is every provider on my child's care list <strong>in network</strong> (specialists, hospital, equipment suppliers, nursing agency, therapists)?</span></label>
+        <label class="check-row"><input type="checkbox" data-check="q5"><span>Is <strong>private duty nursing</strong> covered, and with what limits?</span></label>
+        <label class="check-row"><input type="checkbox" data-check="q6"><span>Which <strong>medications and equipment</strong> require prior authorization?</span></label>
+        <label class="check-row"><input type="checkbox" data-check="q7"><span>When secondary coverage pays our share of a bill, does that amount <strong>count toward our deductible and out-of-pocket max</strong>?</span></label>
+
+        <h3>Good to know</h3>
+        <ul>
+          <li><strong>Child's Medicaid &amp; your HSA:</strong> IRS Publication 969 judges HSA eligibility by the account holder's own coverage (and spouse's), so a child's separate Medicaid shouldn't by itself disqualify you. Confirm that reading with a tax professional.</li>
+          <li><strong>2027 IRS limits:</strong> Family HSA $9,000 ($4,500 self-only); health care FSA $3,500.</li>
+          <li><strong>Autism age rule:</strong> Michigan state pages disagree on whether autism coverage can stop at 18; ask your plan for its rule in writing.</li>
+        </ul>
+      </div>
+    </details>
+
+    <!-- PART 3 -->
+    <details class="chapter" id="part-3">
+      <summary>
+        <span class="ch-title">Part 3 · All 9 Michigan Programs in One Place</span>
+        <span class="ch-toggle"></span>
+      </summary>
+      <div class="ch-body">
+        <p>Checked against the Michigan Medicaid Provider Manual (Oct 1, 2026) and MDHHS. You can apply for these any time of year.</p>
+
+        <div class="filter-pills" role="toolbar" aria-label="Filter programs">
+          <button class="f-pill" type="button" data-filter="all" aria-pressed="true">All 9</button>
+          <button class="f-pill" type="button" data-filter="no-income" aria-pressed="false">Parent income NOT counted (2)</button>
+          <button class="f-pill" type="button" data-filter="autism" aria-pressed="false">Autism &amp; Behavioral</button>
+          <button class="f-pill" type="button" data-filter="medical" aria-pressed="false">Medical &amp; Nursing</button>
+        </div>
+
+        <div id="prog-list">
+          <div class="prog-item" data-tags="no-income medical">
+            <div class="prog-head">
+              <h4><a href="https://www.michigan.gov/mdhhs/assistance-programs/cshcs/home-care-childrens-hcc-tefra-program" target="_blank" rel="noopener">1. Home Care Children's (HCC / TEFRA)</a></h4>
+              <span class="prog-tag">Parent income NOT counted</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Under 18, disabled, needing hospital, nursing facility, or institutional level of care at home.<br><b>Pays for:</b> Full Medicaid coverage for the child (secondary to your employer plan), opening private duty nursing, therapies, and equipment.<br><b>Apply:</b> Packet to local health dept CSHCS office or fax 517-335-9491.</p>
+          </div>
+
+          <div class="prog-item" data-tags="no-income autism">
+            <div class="prog-head">
+              <h4><a href="https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/mentalhealth/medwaivers/childrens-waiver-program" target="_blank" rel="noopener">2. Children's Waiver Program (CWP)</a></h4>
+              <span class="prog-tag">Parent income NOT counted</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Under 18 with a developmental disability needing daily institutional-level care.<br><b>Pays for:</b> Community living supports, respite, equipment, home modifications, family training, plus full Medicaid (pays last after written insurer denials).<br><b>Apply:</b> County CMH Access Center (~669 served/yr, monthly priority pool).</p>
+          </div>
+
+          <div class="prog-item" data-tags="medical">
+            <div class="prog-head">
+              <h4><a href="https://www.michigan.gov/mdhhs/assistance-programs/cshcs/general-information-for-families-about-cshcs" target="_blank" rel="noopener">3. Children's Special Health Care Services (CSHCS)</a></h4>
+              <span class="prog-tag">Any income · sliding yearly fee</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Under 26 with 1 of 2,700+ qualifying physical diagnoses (not autism/behavioral alone).<br><b>Pays for:</b> Specialty copays, deductibles, and coinsurance in network; care coordination; up to 180 hrs/yr nursing respite; possible employer premium help (form MSA-0725). April 2026 to March 2027 fee runs $120 to $2,964/yr, waived with Medicaid.<br><b>Apply:</b> Specialist sends report, or call 1-800-359-3722.</p>
+          </div>
+
+          <div class="prog-item" data-tags="autism">
+            <div class="prog-head">
+              <h4><a href="https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/mentalhealth/medwaivers/children-with-serious-emotional-disturbances-waiver" target="_blank" rel="noopener">4. Serious Emotional Disturbance Waiver (SEDW)</a></h4>
+              <span class="prog-tag">Ask CMH on income rule</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Approved before 18 (stays to 21), at risk of psychiatric hospitalization.<br><b>Pays for:</b> Wraparound, community living supports, respite, family training.<br><b>Apply:</b> County CMH.</p>
+          </div>
+
+          <div class="prog-item" data-tags="medical">
+            <div class="prog-head">
+              <h4><a href="https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/mentalhealth/medwaivers/habilitation-supports-waiver" target="_blank" rel="noopener">5. Habilitation Supports Waiver (HSW)</a></h4>
+              <span class="prog-tag">Any age · requires Medicaid</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Any age with a developmental disability needing institutional-level care.<br><b>Pays for:</b> Community living supports, private duty nursing, respite, equipment, modifications. Top priority at age 18 for youth aging off CWP.<br><b>Apply:</b> County CMH.</p>
+          </div>
+
+          <div class="prog-item" data-tags="medical">
+            <div class="prog-head">
+              <h4>6. Medicaid Private Duty Nursing (PDN)</h4>
+              <span class="prog-tag">Under 21 on Medicaid</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Under 21 on Medicaid (often via HCC or CWP), technology-dependent or medically unstable needing continuous skilled nursing.<br><b>Pays for:</b> In-home RN/LPN hours after exhausting commercial coverage. Ends at 21 (continues only via HSW or MI Choice).</p>
+          </div>
+
+          <div class="prog-item" data-tags="autism">
+            <div class="prog-head">
+              <h4>7. Medicaid Autism Benefit (ABA)</h4>
+              <span class="prog-tag">Under 21 on Medicaid</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Under 21 on Medicaid with an ASD diagnosis and substantial functional impairment.<br><b>Pays for:</b> ABA and behavioral treatment via your county CMH after primary care referral.</p>
+          </div>
+
+          <div class="prog-item" data-tags="">
+            <div class="prog-head">
+              <h4><a href="https://www.michigan.gov/mdhhs/assistance-programs/healthcare/childrenteens" target="_blank" rel="noopener">8. Healthy Kids &amp; MIChild</a></h4>
+              <span class="prog-tag">Household income counted</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Under 19 up to ~212% FPL ($0 monthly premium). MIChild requires no other comprehensive insurance; select Healthy Kids bands allow it. Apply at <a href="https://www.michigan.gov/mibridges" target="_blank" rel="noopener">MI Bridges</a>.</p>
+          </div>
+
+          <div class="prog-item" data-tags="">
+            <div class="prog-head">
+              <h4>9. Medicaid Deductible (Spend-Down)</h4>
+              <span class="prog-tag">Monthly bill threshold</span>
+            </div>
+            <p class="prog-meta"><b>Who:</b> Families over regular Medicaid income limits. Coverage activates for the rest of any month once insurance premiums and medical bills meet your monthly deductible.</p>
+          </div>
+        </div>
+
+        <p style="margin-top:14px;"><strong>Critical Medicaid secondary rule:</strong> Medicaid pays copays, coinsurance, and deductibles only up to Medicaid's own fee rate, and pays <strong>$0</strong> if you go out of network or skip prior authorization on your primary plan.</p>
+      </div>
+    </details>
+
+    <!-- PART 4 -->
+    <details class="chapter" id="part-4">
+      <summary>
+        <span class="ch-title">Part 4 · Buying Your Own Plan on HealthCare.gov (2027)</span>
+        <span class="ch-toggle"></span>
+      </summary>
+      <div class="ch-body">
+        <ul>
+          <li><strong>Dates:</strong> Michigan uses <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" target="_blank" rel="noopener">HealthCare.gov</a>. Open enrollment runs Nov 1, 2026 to Jan 15, 2027 (enroll by <strong>Dec 15</strong> for Jan 1 coverage).</li>
+          <li><strong>Smaller 2027 tax credits:</strong> Extra 2021-2025 federal subsidies expired. Credits stop above 400% FPL ($132,000 for a family of four), expected contributions run 2.15% to 10.22% of income, and excess credit repayment is uncapped starting with 2026 taxes.</li>
+          <li><strong>Splitting coverage:</strong> Often parents buy a Marketplace plan while the child uses Medicaid, CWP, or Home Care Children's. A child eligible for Medicaid/MIChild can't get Marketplace credits; parents still can. For waiver-only or HCC children, ask a Navigator before enrolling.</li>
+          <li><strong>Silver vs. Bronze:</strong> Silver is the only tier with extra cost-sharing reductions (up to 250% FPL). Bronze plans now qualify for an HSA. All Michigan individual plans cover autism/ABA. <strong>Avoid short-term plans and sharing ministries</strong> (no pre-existing condition protections).</li>
+          <li><strong>Healthy Michigan Plan work rules (Jan 1, 2027):</strong> Covers adults up to 133% FPL ($580/mo or 80 hrs/mo). Parents of a child 13 or under and caregivers of a person with a disability are <strong>exempt</strong>, provided you report it at each 6-month renewal.</li>
+          <li><strong>Free help:</strong> HealthCare.gov 800-318-2596 · Michigan DIFS 877-999-6442 · 2027 Navigators: ACCESS, Eastern Michigan Univ., Genesee Health Plan.</li>
+        </ul>
+      </div>
+    </details>
+
+    <!-- PART 5 -->
+    <details class="chapter" id="part-5">
+      <summary>
+        <span class="ch-title">Part 5 · Optional: Save It All Year + Official Sources</span>
+        <span class="ch-toggle"></span>
+      </summary>
+      <div class="ch-body">
+        <p>Once open enrollment is done, you can save this guide so you have a helper ready all year for Explanations of Benefits, denials, CMH calls, and the 18 and 21 birthdays:</p>
+        <ul>
+          <li><strong>In Claude (free up to 5 Projects):</strong> At <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a>, click <em>Projects -&gt; New Project</em> ("Family Health"), attach <a href="michigan-special-needs-health-guide.pdf" download>this PDF</a> + your care list, and paste the instructions below.</li>
+          <li><strong>In ChatGPT:</strong> At <a href="https://chatgpt.com" target="_blank" rel="noopener">chatgpt.com</a>, open <em>Projects -&gt; New Project</em> ("Family Health"), upload <a href="michigan-special-needs-health-guide.pdf" download>this PDF</a> + your care list, and paste the instructions below into Project instructions.</li>
+          <li><strong>In Google Gemini (requires Google AI Pro):</strong> At <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a>, create a Gem ("Family Health") with this PDF + your care list + the instructions below, and switch the model menu to <strong>Deeper Analysis (Gemini 4 Neon)</strong>.</li>
+        </ul>
+
+        <div class="prompt-wrap">
+          <div class="prompt-bar">
+            <span style="font-size:13px; font-weight:600; color:var(--muted);">All-Year Project Instructions</span>
+            <button class="copy-btn" type="button" id="copy-kit">Copy Instructions</button>
+          </div>
+          <pre id="kit-prompt">You help a Michigan parent of a child with special needs with health coverage decisions. Use the attached guide, "Choosing a Health Plan When Your Child Has Special Needs (Michigan)," as your main source.
+
+- Answer from the guide first and say which section the answer comes from. If the guide doesn't cover it, say so before answering from general knowledge.
+- For any program eligibility question, say what the guide shows and who to call to confirm. Never tell me my child definitely qualifies or doesn't.
+- When comparing health plans, show the math: yearly premium + likely family out-of-pocket - HSA/FSA tax savings. List what you assumed, and check whether the family deductible and out-of-pocket max are shared across the family or capped per person, whether secondary payments count toward them, and whether my child's providers are in network.
+- End with the 1-3 questions I should confirm with HR, the insurance company, our CMH or a Navigator, plus what can wait until later.
+- Never ask for Social Security numbers, member IDs or Medicaid ID numbers.
+
+About my family: [who's covered, child's age, programs my child is on, what I'm trying to decide]</pre>
+        </div>
+
+        <h3>Primary sources (checked November 27, 2026)</h3>
+        <ul style="font-size:14.5px; color:var(--muted);">
+          <li><a href="https://www.mdch.state.mi.us/dch-medicaid/manuals/MedicaidProviderManual.pdf" target="_blank" rel="noopener">Michigan Medicaid Provider Manual (Oct 1, 2026)</a> · <a href="https://www.michigan.gov/mdhhs/assistance-programs/cshcs/home-care-childrens-hcc-tefra-program" target="_blank" rel="noopener">Home Care Children's (HCC/TEFRA)</a></li>
+          <li><a href="https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/mentalhealth/medwaivers/childrens-waiver-program" target="_blank" rel="noopener">Children's Waiver</a> (<a href="https://content.govdelivery.com/attachments/MIDHHS/2026/04/16/file_attachments/3620395/Final%20Bulletin%20MMP%2026-13-Correction.pdf" target="_blank" rel="noopener">MMP 26-13</a>) · <a href="https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/mentalhealth/medwaivers/children-with-serious-emotional-disturbances-waiver" target="_blank" rel="noopener">SED Waiver</a> · <a href="https://www.michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/mentalhealth/medwaivers/habilitation-supports-waiver" target="_blank" rel="noopener">Habilitation Supports Waiver</a></li>
+          <li><a href="https://www.michigan.gov/mdhhs/assistance-programs/cshcs/general-information-for-families-about-cshcs" target="_blank" rel="noopener">CSHCS for Families</a> &amp; <a href="https://www.michigan.gov/documents/mdhhs/MSA-0738-B_520017_7.pdf" target="_blank" rel="noopener">Fee Schedule MSA-0738-B (April 2026)</a></li>
+          <li><a href="https://www.michigan.gov/mdhhs/assistance-programs/healthcare/childrenteens" target="_blank" rel="noopener">Healthy Kids &amp; MIChild</a> (<a href="https://dhhs.michigan.gov/OLMWEB/EX/BP/Public/BEM/130.pdf" target="_blank" rel="noopener">BEM 130</a>) · <a href="https://www.michigan.gov/difs/consumers/insurance/health-insurance/autism/autism-page" target="_blank" rel="noopener">Autism Insurance (DIFS)</a> &amp; <a href="https://www.michigan.gov/en/autism/insurance" target="_blank" rel="noopener">MDHHS</a></li>
+          <li><a href="https://www.michigan.gov/healthymiplan/new-medicaid-work-requirements" target="_blank" rel="noopener">Healthy Michigan Work Rules</a> &amp; <a href="https://www.michigan.gov/mdhhs/assistance-programs/medicaid/medicaid-changes" target="_blank" rel="noopener">2027 Medicaid Changes</a> · <a href="https://www.michigan.gov/difs/consumers/insurance/health-insurance/individual/limited-benefit-ins-plans" target="_blank" rel="noopener">Short-Term Plans (DIFS)</a></li>
+          <li><a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/" target="_blank" rel="noopener">HealthCare.gov Dates</a> · <a href="https://www.irs.gov/publications/p974" target="_blank" rel="noopener">IRS Pub 974</a> &amp; <a href="https://www.irs.gov/pub/irs-drop/rp-26-26.pdf" target="_blank" rel="noopener">RP 26-26</a> · <a href="https://www.irs.gov/pub/irs-pdf/p969.pdf" target="_blank" rel="noopener">IRS Pub 969</a>, <a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf" target="_blank" rel="noopener">RP 26-24</a>, <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener">RP 26-35</a>, <a href="https://www.irs.gov/pub/irs-drop/n-26-05.pdf" target="_blank" rel="noopener">Notice 2026-05</a></li>
+          <li><a href="https://www.cms.gov/files/document/2026-2027-navigator-awardee-summaries.pdf" target="_blank" rel="noopener">CMS 2026-2027 Navigator Awards</a> · <a href="https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/" target="_blank" rel="noopener">KFF 2027 Open Enrollment</a></li>
+        </ul>
+      </div>
+    </details>
+
+    <footer>
+      <span>Kara Dedert · <a href="https://zacky.co">zacky.co</a> · <a href="mailto:kara@zacky.co">kara@zacky.co</a></span>
+      <span>Educational guide, not legal, tax, or insurance advice.</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-open]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          var id = link.getAttribute('data-open');
+          var el = document.getElementById(id);
+          if (el && el.tagName === 'DETAILS') el.open = true;
+        });
+      });
+
+      var prompts = {
+        employer: "I'm a Michigan parent of a child with special needs. I've attached this Michigan coverage guide and my health plan options (or I'll upload them next).\n\nPlease do NOT dump a long wall of text yet. Ask me just 3 short, plain-English questions in one message so I can reply once:\n1. Who is covered in our family (ages), and which Michigan programs from the guide is my child already on (such as a waiver, Medicaid, Home Care Children's, CSHCS, or none yet)?\n2. Roughly what care does my child use in a year (specialists, hospital, therapies, equipment, nursing), and do their bills usually hit our deductible early?\n3. How often am I paid (for paycheck math), does my employer put money into an HSA, and roughly what tax bracket are we in?\n\nOnce I answer:\n1. Compare every plan side by side: yearly premium + likely family out-of-pocket (checking whether deductibles and out-of-pocket maximums are shared across the family or capped per person, and flagging whether secondary payments count) - HSA or FSA tax savings.\n2. Point out any Michigan program in the attached guide (such as Home Care Children's / TEFRA or CSHCS) worth asking about.\n3. Tell me in 2 plain sentences what would change your answer.\n4. Create a calm, printable one-page \"Our Family Coverage Sheet\" (use an Artifact in Claude or Canvas in ChatGPT, clean white paper style, zero dark-mode dashboard look) with:\n   - Which plan wins for our family and why, in plain numbers\n   - The 3-4 exact questions to confirm with HR or member services before locking it in\n   - A \"Can Wait\" box listing what I do NOT need to solve tonight (like future renewals or age-18/21 transitions), ending with a reminder to close the laptop and take my evening back.",
+        marketplace: "We buy our own health insurance in Michigan on HealthCare.gov, and my child has special needs. I've attached this Michigan coverage guide and the Marketplace plans we're considering (or I'll upload them next).\n\nPlease do NOT dump a long wall of text yet. Ask me just 3 short, plain-English questions in one message so I can reply once:\n1. Who is in our household (ages), what county in Michigan are we in, and what is our estimated 2027 household income (for tax credit and Silver cost-sharing math)?\n2. Which Michigan programs from the guide is my child already on (Medicaid, MIChild, Children's Waiver, Home Care Children's, CSHCS, or none yet)?\n3. Roughly what care, prescriptions, therapies, or nursing does our family expect in 2027?\n\nOnce I answer:\n1. Help us check who goes on which coverage (flagging the child-on-Medicaid tax credit rule) and compare Silver (with any cost-sharing reductions) vs. Bronze (with HSA tax savings) with our estimated 2027 tax credit included.\n2. Point out any Michigan program in the guide worth asking about.\n3. Create a calm, printable one-page \"Our Family Coverage Sheet\" (use an Artifact in Claude or Canvas in ChatGPT, clean white paper style, zero dark-mode dashboard look) with the winning setup, the 3 questions to confirm with a Michigan Navigator or insurer before Dec 15, and a \"Can Wait\" box so I can close the laptop and take my evening back."
+      };
+
+      var mainPre = document.getElementById('main-prompt');
+      var pTabs = document.querySelectorAll('.p-tab');
+      pTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-prompt');
+          pTabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+          mainPre.textContent = prompts[key];
+        });
+      });
+
+      function copyFrom(el, btn, label) {
+        var text = el.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text);
+        }
+        btn.classList.add('copied');
+        btn.textContent = 'Copied!';
+        setTimeout(function () {
+          btn.classList.remove('copied');
+          btn.textContent = label;
+        }, 1800);
+      }
+
+      document.getElementById('copy-main').addEventListener('click', function () {
+        copyFrom(mainPre, this, 'Sort My Plans (Copy)');
+      });
+      document.getElementById('copy-kit').addEventListener('click', function () {
+        copyFrom(document.getElementById('kit-prompt'), this, 'Copy Instructions');
+      });
+
+      var pills = document.querySelectorAll('.f-pill');
+      var items = document.querySelectorAll('.prog-item');
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var tag = pill.getAttribute('data-filter');
+          pills.forEach(function (p) { p.setAttribute('aria-pressed', String(p === pill)); });
+          items.forEach(function (item) {
+            if (tag === 'all') {
+              item.hidden = false;
+            } else {
+              var tags = (item.getAttribute('data-tags') || '').split(/\s+/);
+              item.hidden = tags.indexOf(tag) === -1;
+            }
+          });
+        });
+      });
+
+      var KEY = 'mi_health_guide_checks_v2';
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+      document.querySelectorAll('[data-check]').forEach(function (cb) {
+        var id = cb.getAttribute('data-check');
+        cb.checked = !!saved[id];
+        cb.closest('.check-row').classList.toggle('done', cb.checked);
+        cb.addEventListener('change', function () {
+          saved[id] = cb.checked;
+          cb.closest('.check-row').classList.toggle('done', cb.checked);
+          try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
