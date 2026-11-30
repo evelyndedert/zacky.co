@@ -1,134 +1,1537 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zacky · Operations and AI consulting</title>
-<meta name="description" content="You know your organization. We help you see what’s possible. Zacky helps you find what’s slowing your organization down, redesign the process, and build the systems to move it forward.">
-<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-<style>
-:root{--paper:oklch(98.4% .004 80);--ink:oklch(22% .008 65);--muted:oklch(47% .009 65);--line:oklch(85% .008 65);--accent:oklch(48% .14 32);--soft:oklch(94.5% .009 80)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:36px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}img{display:block;max-width:100%}button,input,textarea{font:inherit}.shell{width:calc(100% - 112px);max-width:1440px;margin:auto}.skip{position:fixed;top:-100px;left:20px;background:var(--ink);color:var(--paper);padding:12px;z-index:20}.skip:focus{top:10px}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:5px}nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;border-bottom:1px solid var(--line)}.logo{text-decoration:none;display:flex;align-items:center;gap:13px}.mark{font:700 37px/1 'Playfair Display',Georgia,serif}.brand{font-size:20px;font-weight:600;letter-spacing:-.8px}.navlinks{display:flex;gap:34px;align-items:center;font-size:13px}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--accent)}.nav-cta{border-bottom:1px solid var(--ink);padding:6px 0}.arrow{display:inline-block;margin-left:14px;transition:transform .2s}.nav-cta:hover .arrow,.textlink:hover .arrow{transform:translate(3px,-3px)}
-.hero{padding:72px 0 0}.hero-grid{display:grid;grid-template-columns:1fr 3fr;gap:24px}.label{font-size:12px;font-weight:500;line-height:1.7}.hero-label{padding-top:12px;max-width:160px}.hero-label span{display:block;color:var(--muted);margin-top:18px}.hero h1{font-size:clamp(42px,5.5vw,83px);line-height:1.04;font-weight:500;letter-spacing:-.065em;margin:0;max-width:18ch}.hero h1 span{color:var(--accent)}.hero-bottom{display:grid;grid-template-columns:1.6fr 1fr;align-items:end;gap:50px;margin-top:34px}.hero-bottom p{max-width:45ch;margin:0;font-size:17px;color:var(--muted)}.textlink{font-size:14px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:8px;justify-self:end;white-space:nowrap}.landscape{margin:56px 0 0}.landscape img{width:100%;height:clamp(260px,35vw,490px);object-fit:cover;object-position:50% 55%}.landscape figcaption{display:flex;justify-content:space-between;gap:20px;padding:14px 0;font-size:11px;color:var(--muted)}
-.section{padding:112px 0}.section-grid{display:grid;grid-template-columns:1fr 3fr;gap:24px}.section-label{font-size:12px;font-weight:500;padding-top:9px}.section-label .index{color:var(--accent);margin-right:22px}h2{font-size:clamp(32px,3.8vw,56px);font-weight:500;letter-spacing:-.05em;line-height:1.1;margin:0;max-width:21ch}.intro{max-width:51ch;color:var(--muted);margin:24px 0 42px;font-size:17px}.services{margin-top:50px}.service{border-top:1px solid var(--line);display:grid;grid-template-columns:40px 1fr 1.1fr;gap:24px;padding:28px 0}.service .n{font-size:12px;color:var(--muted);padding-top:4px}h3{font-size:22px;line-height:1.25;font-weight:500;letter-spacing:-.035em;margin:0}.service p{font-size:14px;color:var(--muted);margin:0;max-width:37ch}.proof{background:var(--soft)}.proof-layout{display:grid;grid-template-columns:1fr 1fr;gap:66px;margin-top:48px}.result{font-size:clamp(72px,9vw,126px);letter-spacing:-.075em;font-weight:500;line-height:1}.result small{font-size:.43em}.result-caption{font-size:15px;max-width:30ch;color:var(--muted)}.results-secondary{border-top:1px solid var(--line)}.result-row{padding:22px 0;display:grid;grid-template-columns:90px 1fr;gap:20px;border-bottom:1px solid var(--line)}.result-row strong{font-size:36px;font-weight:500;letter-spacing:-.06em;line-height:1.2}.result-row p{margin:0;font-size:13px;color:var(--muted)}.draft-note{font-size:11px;margin:26px 0 0;color:var(--muted)}
-.people{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:48px}.portrait{width:100%;aspect-ratio:4/4.1;object-fit:cover;object-position:center 30%;background:var(--soft)}.person-heading{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin:22px 0 15px}.person-heading span{font-size:11px;color:var(--muted)}.person p{font-size:14px;color:var(--muted);max-width:48ch;margin:0}.contact{background:var(--ink);color:var(--paper);padding:90px 0 50px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%}.contact h2{font-size:clamp(42px,5vw,72px);max-width:11ch}.contact p{color:oklch(78% .006 65);font-size:15px;max-width:35ch}.contact .label{color:oklch(78% .006 65);margin-bottom:30px}.contact form{display:grid;gap:22px}.contact label{display:grid;gap:7px;font-size:12px}.contact input,.contact textarea{background:transparent;border:0;border-bottom:1px solid oklch(55% .008 65);color:var(--paper);border-radius:0;padding:10px 0;width:100%;font-size:16px}.contact textarea{resize:vertical;min-height:85px}.contact button{background:var(--paper);color:var(--ink);border:0;padding:16px 20px;display:flex;justify-content:space-between;cursor:pointer;font-size:14px}.contact button:hover{background:oklch(89% .009 65)}.contact .form-note{font-size:11px;margin:0}.status{font-size:14px;margin:0;min-height:22px}.foot{margin-top:65px;border-top:1px solid oklch(40% .008 65);padding-top:24px;display:flex;justify-content:space-between;font-size:11px;color:oklch(78% .006 65)}.foot a{text-decoration:none}.person p.reviews{margin-top:14px;font-size:13px}.person p.reviews a{color:var(--ink);text-underline-offset:3px}.preview{font-size:10px;color:var(--muted);text-align:center;padding:8px;letter-spacing:.03em}
-@media(min-width:1600px){.hero h1{font-size:88px}}
-@media(max-width:900px){.shell{width:calc(100% - 56px)}.hero-grid,.section-grid{grid-template-columns:1fr 3fr;gap:20px}.hero{padding-top:48px}.hero-bottom{grid-template-columns:1fr;gap:24px}.textlink{justify-self:start}.hero h1{font-size:clamp(40px,6vw,60px)}.service{grid-template-columns:25px 1fr;gap:14px}.service p{grid-column:2;max-width:100%}.section{padding:72px 0}.proof-layout{gap:28px}.result-row{grid-template-columns:1fr;gap:7px}.person-heading{display:block}.person-heading span{display:block;margin-top:5px}.contact-grid{gap:8%}}
-@media(max-width:600px){.shell{width:calc(100% - 40px)}nav{padding:20px 0}.brand{font-size:18px}.mark{font-size:30px}.navlinks{gap:0}.navlinks .section-nav{display:none}.nav-cta{font-size:11px}.arrow{margin-left:8px}.hero{padding-top:32px}.hero-grid,.section-grid{grid-template-columns:1fr;gap:24px}.hero-label{max-width:none;padding:0;font-size:11px}.hero-label br{display:none}.hero-label span{display:none}.hero h1{font-size:clamp(40px,10.5vw,62px);max-width:17ch;letter-spacing:-.06em}.hero-bottom{margin-top:24px;gap:24px}.hero-bottom p{font-size:15px}.landscape{margin-top:34px}.landscape img{height:260px;object-position:52% center}.landscape figcaption{font-size:10px}.landscape figcaption span:last-child{display:none}.section{padding:56px 0}.section-label{padding:0}h2{font-size:34px}.intro{font-size:15px;margin:20px 0 32px}.services{margin-top:30px}.service{padding:22px 0;grid-template-columns:22px 1fr;gap:12px}.service h3{font-size:22px}.service p{font-size:14px}.proof-layout{grid-template-columns:1fr;margin-top:30px;gap:24px}.result{font-size:96px}.result-caption{max-width:35ch}.result-row{grid-template-columns:76px 1fr;gap:20px}.people{grid-template-columns:1fr;gap:38px;margin-top:30px}.portrait{aspect-ratio:1/1;object-position:center 25%}.person-heading{display:flex}.person-heading span{margin:0}.contact{padding:56px 0 30px}.contact-grid{grid-template-columns:1fr;gap:36px}.contact h2{font-size:48px;max-width:12ch}.contact .label{margin-bottom:22px}.foot{gap:20px;margin-top:42px;flex-wrap:wrap}.preview{font-size:9px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zacky · Operations and AI consulting</title>
+  <meta name="description" content="Zacky works directly with executives, owner-led businesses, and organizations to build custom workflows, live ops boards, and private AI on the tools you already own.">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --alabaster: #FAF8F5;
+      --rose-tint: #FBF4F5;
+      --rose-line: #E8CFD3;
+      --line: #E8E2DA;
+      --line-strong: #D7CFC4;
+      --ink: #1A1817;
+      --muted: #5F5953;
+      --soft: #8C847C;
+      --accent: #7A2432;
+      --accent-dark: #5C1A25;
+      --ok: #1E6B45;
+      --ok-bg: #EEF7F1;
+      --warn: #9A4D10;
+      --warn-bg: #FDF4EC;
+      --star: #B57A1F;
+      --serif: 'Lora', Georgia, Cambria, serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --max: 1200px;
+    }
 
-/* Final review: bring the action into the reading path and give portraits room. */
-.hero-bottom{grid-template-columns:1fr;gap:24px}.hero-bottom .textlink{justify-self:start}.hero-bottom p{max-width:52ch}
-.section-label,.label{font-size:13px}.landscape figcaption{font-size:12px}.landscape figcaption span:last-child{display:none}
-.service .n{display:none}.service{grid-template-columns:1fr 1.1fr}.service p{font-size:15px}
-#people .section-grid{grid-template-columns:1fr}#people .section-label{margin-bottom:6px}#people h2{max-width:23ch}.people{gap:48px}.portrait{aspect-ratio:1.25/1;object-position:center 30%}.person p{font-size:15px;max-width:57ch}.person-heading span{font-size:13px}
-.result{font-size:72px}.result-row p{font-size:14px}.contact h2{font-size:clamp(42px,4.4vw,64px);max-width:14ch}
-@media(max-width:900px){.service{grid-template-columns:1fr}.service p{grid-column:1}}
-@media(max-width:600px){.section-label,.hero-label{font-size:11px}.landscape figcaption{font-size:10px}.people{gap:38px}.portrait{aspect-ratio:1/1}.person-heading span{font-size:11px}.result{font-size:72px}.contact h2{font-size:44px}}
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: fixed;
+      top: -100px;
+      left: 20px;
+      background: var(--ink);
+      color: var(--white);
+      padding: 10px 14px;
+      border-radius: 6px;
+      z-index: 60;
+    }
+    .skip:focus { top: 12px; }
 
-/* More expressive art direction; sharper problem-to-possibility messaging. */
-.hero{padding-top:58px}.hero h1{font-weight:600}.hero-bottom p{font-size:18px;line-height:1.55;max-width:52ch}.hero-bottom .textlink{display:inline-flex;align-items:center;gap:25px;background:var(--accent);color:var(--paper);border:0;padding:16px 22px;font-size:15px;transition:background .2s,transform .2s}.hero-bottom .textlink:hover{background:var(--ink);transform:translateY(-2px)}
-.landscape{position:relative;margin-top:48px;overflow:hidden}.landscape img{height:500px;object-position:center 58%}.art-caption{position:absolute;left:40px;top:34px;z-index:1;font-size:clamp(30px,3.8vw,54px);font-weight:600;letter-spacing:-.055em;line-height:1.05;color:var(--ink)}.art-caption span{display:block;margin-top:15px;font-size:58px}.landscape figcaption{background:var(--paper);position:relative}
-.possibility{background:var(--accent);color:var(--paper);padding:90px 0;margin-top:70px}.possibility-grid{display:grid;grid-template-columns:1fr 1fr;gap:12%}.possibility .label{margin:0 0 30px}.possibility h2{font-size:clamp(44px,5.8vw,84px);line-height:1.03;letter-spacing:-.06em}.possibility h2 em{font-style:normal;color:oklch(86% .07 65)}.possibility-intro{max-width:34ch;font-size:16px;margin:26px 0 0}.frictions{padding-top:8px}.frictions details{border-top:1px solid oklch(76% .07 45);padding:24px 0}.frictions details:last-child{border-bottom:1px solid oklch(76% .07 45)}.frictions summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:22px;line-height:1.3;font-weight:500;letter-spacing:-.03em;cursor:pointer}.frictions summary::-webkit-details-marker{display:none}.frictions summary:focus-visible{outline:2px solid var(--paper);outline-offset:8px}.toggle{font-size:28px;font-weight:400;transition:transform .25s}.frictions details[open] .toggle{transform:rotate(45deg)}.answer{max-width:45ch;font-size:15px;line-height:1.6;padding-right:34px}.answer p{margin:18px 0}.answer strong{font-size:16px;font-weight:600;display:block;margin-top:24px}.answer strong+p{margin-top:6px}.form-intro{margin:0 0 8px!important;font-size:18px!important;color:var(--paper)!important;max-width:none!important}.contact .label{color:oklch(82% .08 55)}
-@keyframes enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:no-preference){.hero h1{animation:enter .7s cubic-bezier(.16,1,.3,1) both}.hero-bottom{animation:enter .7s .12s cubic-bezier(.16,1,.3,1) both}}
-@media(max-width:900px){.possibility-grid{gap:7%}.frictions summary{font-size:19px}.art-caption{font-size:38px}.landscape img{height:400px}}
-@media(max-width:600px){.hero{padding-top:32px}.hero h1{font-weight:500}.hero-bottom p{font-size:16px}.hero-bottom .textlink{padding:15px 18px}.landscape img{height:330px;object-position:54% center}.art-caption{left:20px;top:23px;font-size:30px}.art-caption span{font-size:34px;margin-top:10px}.possibility{padding:52px 0;margin-top:36px}.possibility-grid{grid-template-columns:1fr;gap:36px}.possibility h2{font-size:56px}.possibility .label{margin-bottom:22px}.possibility-intro{font-size:15px}.frictions summary{font-size:20px}.answer{padding-right:15px}.contact .form-intro{font-size:17px!important}}
+    .shell {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 36px;
+    }
+    @media (max-width: 700px) { .shell { padding: 0 20px; } }
 
-/* Portraits are small source files (480px / 320px wide); show them small so they stay sharp. */
-.portrait,.people .portrait{width:200px;height:200px;aspect-ratio:auto;object-position:center 25%}
-@media(max-width:600px){.portrait,.people .portrait{width:160px;height:160px}}
+    /* Sticky Nav */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { display: inline-flex; align-items: baseline; gap: 9px; }
+    .brand-mark {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .brand-name { font-size: 18px; font-weight: 700; letter-spacing: -0.025em; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta {
+      background: var(--accent);
+      color: #FFFFFF !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 13.5px;
+      transition: background 150ms ease, transform 150ms ease;
+    }
+    .nav-cta:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    @media (max-width: 760px) { .nav-links .hide-sm { display: none; } }
 
-/* The terracotta block bleeds edge to edge, so inset its content more than the page margin. */
-.possibility-grid{padding-inline:clamp(24px,5vw,96px);gap:6%;grid-template-columns:1.15fr 1fr}.possibility-intro{max-width:46ch;font-size:17px}.frictions summary:focus-visible{outline-offset:4px}
-@media(max-width:600px){.possibility-grid{padding-inline:0;grid-template-columns:1fr}.possibility-intro{font-size:15px}}
+    /* Type */
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .kicker::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      color: var(--ink);
+      margin: 0;
+      text-wrap: balance;
+    }
+    h1 {
+      font-size: clamp(44px, 6.2vw, 78px);
+      line-height: 1.03;
+      letter-spacing: -0.028em;
+      max-width: 17ch;
+    }
+    h1 em, h2 em { font-style: italic; color: var(--accent); }
+    h2 {
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -0.022em;
+    }
 
-/* Sections 01-02: full width, giant numerals, scroll animation (only when JS + motion allowed). */
-#approach .section-grid,#work .section-grid{grid-template-columns:1fr}#approach .section-label,#work .section-label{margin-bottom:6px}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;position:relative;padding-top:36px;margin-top:56px}
-.services::before{content:"";position:absolute;top:0;left:0;height:2px;width:100%;background:var(--accent);transform-origin:left}
-.service,.service:first-child{display:block;border-top:0;padding:0}
-.service .n{display:block;font-size:clamp(72px,8vw,120px);font-weight:500;letter-spacing:-.07em;line-height:.9;color:var(--accent);padding:0;margin-bottom:22px}
-.service h3{font-size:26px;margin-bottom:12px}.service p{max-width:34ch}
-.proof-layout{grid-template-columns:1fr 1fr;gap:8%;margin-top:56px}
-.proof .result{font-size:clamp(96px,11vw,168px);color:var(--accent);font-weight:500;letter-spacing:-.075em;line-height:.95}
-.proof .result small{font-size:.45em}.result-caption{font-size:16px;max-width:34ch;margin-top:18px}
-.bar{height:3px;background:var(--line);margin-top:22px;max-width:420px}.bar span{display:block;height:100%;width:99.4%;background:var(--accent)}
-.anim .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
-.anim .reveal.in{opacity:1;transform:none}
-.anim .service.reveal:nth-child(2){transition-delay:.15s}.anim .service.reveal:nth-child(3){transition-delay:.3s}
-.anim .stat.reveal:nth-child(2){transition-delay:.15s}
-.anim .services::before{transform:scaleX(0);transition:transform 1.4s cubic-bezier(.16,1,.3,1)}.anim .services.in::before{transform:scaleX(1)}
-.anim .bar span{width:0;transition:width 1.8s .3s cubic-bezier(.16,1,.3,1)}.anim .stat.in .bar span{width:99.4%}
-@media(max-width:900px){.services{gap:28px}.service h3{font-size:22px}}
-@media(max-width:600px){.services{grid-template-columns:1fr;gap:40px;margin-top:36px}.service .n{font-size:72px}.proof-layout{grid-template-columns:1fr;gap:48px;margin-top:36px}.proof .result{font-size:104px}}
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 26px;
+      border-radius: 8px;
+      border: 0;
+      cursor: pointer;
+      transition: background 150ms ease, transform 150ms ease;
+    }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-primary:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
 
-/* Hero full width on tablet/desktop: headline in two long lines, labels in one row above. */
-@media(min-width:601px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-label{max-width:none;display:flex;gap:40px;padding-top:0}.hero-label br{display:none}.hero-label span{margin-top:0}
-.hero h1{max-width:none;font-size:clamp(44px,5.4vw,92px)}.hero h1 span{display:block}.hero-bottom p{max-width:62ch}}
-@media(min-width:800px){.hero h1 br{display:none}}
+    .review-link {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .review-link .stars { color: var(--star); letter-spacing: 1px; }
+    .review-link .ul {
+      text-decoration: underline;
+      text-decoration-color: var(--rose-line);
+      text-underline-offset: 4px;
+    }
+    .review-link:hover .ul { color: var(--accent); text-decoration-color: var(--accent); }
 
-/* Four approach steps: 4 across on desktop, 2x2 on tablet, 1 on phone. */
-.services{grid-template-columns:repeat(4,1fr);gap:40px}.service .n{font-size:clamp(64px,6.5vw,108px)}.service p{max-width:30ch}
-.anim .service.reveal:nth-child(4){transition-delay:.45s}
-@media(max-width:1000px){.services{grid-template-columns:repeat(2,1fr);row-gap:48px}}
-@media(max-width:600px){.services{grid-template-columns:1fr}}
+    /* 1. HERO with architectural synthesis streamlines */
+    .hero {
+      position: relative;
+      padding: 96px 0 72px;
+      border-bottom: 1px solid var(--line);
+      overflow: hidden;
+      background: var(--white);
+    }
+    #flock-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .hero-sub {
+      font-size: clamp(18px, 1.8vw, 22px);
+      line-height: 1.5;
+      color: var(--muted);
+      max-width: 48ch;
+      margin: 26px 0 38px;
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      flex-wrap: wrap;
+    }
+    .trust-strip {
+      margin-top: 72px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .trust-strip span { display: inline-flex; align-items: center; gap: 10px; }
+    .trust-strip span::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      background: var(--accent);
+    }
+    @media (max-width: 720px) {
+      .hero { padding: 56px 0 48px; }
+      .trust-strip { margin-top: 44px; flex-direction: column; gap: 12px; }
+    }
 
-/* People: photo beside text, terracotta wipe reveal on scroll. */
-.people{grid-template-columns:1fr 1fr;gap:56px;margin-top:56px}
-.person{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:start}
-.portrait-wrap{position:relative;overflow:hidden;width:200px;height:200px;background:var(--soft)}
-.portrait-wrap .portrait{width:100%;height:100%;transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
-.person .person-heading{display:block;margin:2px 0 14px}.person-heading h3{font-size:30px;letter-spacing:-.04em}
-.person .person-heading span{display:block;margin-top:6px;color:var(--accent);font-size:13px;font-weight:500}
-.person p{font-size:15px;max-width:46ch}
-.person.in .portrait-wrap:hover .portrait,.portrait-wrap:hover .portrait{transform:scale(1.05)}
-.anim .portrait-wrap::after{content:"";position:absolute;inset:0;background:var(--accent);transform-origin:right;transition:transform 1s cubic-bezier(.77,0,.18,1) .15s}
-.anim .person.in .portrait-wrap::after{transform:scaleX(0)}
-.anim .person .portrait{transform:scale(1.18)}.anim .person.in .portrait{transform:scale(1)}
-.anim .person.reveal:nth-child(2){transition-delay:.2s}.anim .person:nth-child(2) .portrait-wrap::after{transition-delay:.4s}
-@media(max-width:1100px){.people{grid-template-columns:1fr;gap:48px}.person p{max-width:60ch}}
-@media(max-width:600px){.people{margin-top:32px}.person{grid-template-columns:1fr;gap:20px}.portrait-wrap{width:160px;height:160px}.person-heading h3{font-size:26px}}
-</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://zacky.co/#business", "name": "Zacky", "url": "https://zacky.co", "email": "kara@zacky.co", "description": "Zacky finds the bottlenecks in how an organization actually runs, then builds what clears them, for owner-led businesses, nonprofits and global organizations, in person or remotely.", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}], "hasMap": "https://maps.google.com/?cid=16050504576699784308", "sameAs": ["https://g.page/r/CXTc-I_f2L7eECE", "https://maps.google.com/?cid=16050504576699784308"], "founder": {"@type": "Person", "@id": "https://zacky.co/#kara-dedert", "name": "Kara Dedert", "jobTitle": "Founder", "worksFor": {"@id": "https://zacky.co/#business"}, "url": "https://zacky.co/#people", "sameAs": ["https://www.linkedin.com/in/kara-dedert-b73a9975"]}}</script>
-<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window)document.documentElement.classList.add("anim");</script></head>
-<body><a href="#main" class="skip">Skip to content</a>
-<div class="shell"><nav aria-label="Main navigation"><a href="#" class="logo" aria-label="Zacky home"><span class="mark" aria-hidden="true">Z</span><span class="brand">Zacky</span></a><div class="navlinks"><a class="section-nav" href="#approach">Our approach</a><a class="section-nav" href="#people">Meet Zacky</a><a class="nav-cta" href="#conversation">Book a conversation <span class="arrow" aria-hidden="true">↗</span></a></div></nav></div>
-<main id="main"><header class="hero shell"><div class="hero-grid"><div class="hero-label label">Your work.<br> Fewer bottlenecks.<span>Process redesign · AI &amp; implementation</span></div><div><h1>You know your organization. <br><span>We help you see <br>what’s possible.</span></h1><div class="hero-bottom"><p>Work that flows. Answers when you need them. Your key numbers at your fingertips. Zacky helps you clear the bottlenecks, redesign how the work moves, and build the systems that give you room to lead.</p><a class="textlink" href="#conversation">Book a conversation <span class="arrow" aria-hidden="true">↗</span></a></div></div></div><figure class="landscape"><div class="art-caption" aria-hidden="true">Make room<br>for what’s next.<span>↗</span></div><img src="images/open-road.jpg" width="950" height="535" alt="An open road through green hills toward the sea at sunrise"><figcaption><span>Clear what’s holding you back. See where you could go.</span><span>Operations / AI / Implementation</span></figcaption></figure></header>
-<section class="possibility" aria-labelledby="possibility-title"><div class="shell possibility-grid"><div><p class="label">Recognize the feeling?</p><h2 id="possibility-title">Get out of<br>the weeds.<br><em>Look ahead.</em></h2><p class="possibility-intro">Most leaders spend their best hours keeping things moving: chasing updates, pulling numbers, answering the questions only they can answer. Clear the bottlenecks and that time comes back as room to think, decide, and grow.</p></div><div class="frictions"><details open><summary><span>“Everything waits on me.”</span><span class="toggle" aria-hidden="true">+</span></summary><div class="answer"><p>Approvals, decisions, and handoffs stack up behind one or two people. When they’re out, the work stops.</p><strong>Work that flows.</strong><p>We map where the work gets stuck, redesign the path, and let routine steps move on their own, with a person responsible for the exceptions.</p></div></details><details><summary><span>“I know it’s in here somewhere.”</span><span class="toggle" aria-hidden="true">+</span></summary><div class="answer"><p>Updates live in inboxes, spreadsheets, and someone’s memory. Getting a straight answer becomes a job of its own.</p><strong>The information you need, when you need it.</strong><p>Bring what people need into one place they can trust, with a path back to the source.</p></div></details><details><summary><span>“How are we actually doing?”</span><span class="toggle" aria-hidden="true">+</span></summary><div class="answer"><p>The numbers that tell you you’re on track take days to pull, so they get looked at too late.</p><strong>Key indicators at your fingertips.</strong><p>One view that updates itself, points out what changed and why it matters, and tells you when something needs your attention.</p></div></details><details><summary><span>“We’re too busy running it to grow it.”</span><span class="toggle" aria-hidden="true">+</span></summary><div class="answer"><p>There’s no time left to step back, test a new idea, or plan for what’s next.</p><strong>Room to lead.</strong><p>With the routine running and the numbers in view, your time goes to strategy: where to grow, what would break at twice the size, and where AI can open something new.</p></div></details></div></div></section><section class="section shell" id="approach"><div class="section-grid"><div class="section-label"><span class="index">01</span>Our approach</div><div><h2>Understand the work.<br>Then make it work better.</h2><p class="intro">You bring the knowledge of your organization. We bring an independent view of what’s possible, then work alongside you to put it into practice.</p><div class="services"><article class="service reveal"><span class="n">01</span><h3>See the opportunity</h3><p>We map the work with your team and identify the delays, repeated tasks, and missed handoffs. We use your own records to understand the cost and choose what is worth changing.</p></article><article class="service reveal"><span class="n">02</span><h3>Redesign the work</h3><p>We simplify the process before adding technology. Tools are chosen around your goals, existing systems, and budget, including capabilities you already have.</p></article><article class="service reveal"><span class="n">03</span><h3>Build it with your team</h3><p>We build and test the system with the people who will use it. You get clear ownership, documentation, and human review where it matters.</p></article><article class="service reveal"><span class="n">04</span><h3>Keep it growing with&nbsp;you</h3><p>As your organization changes, the system changes with it. We check whether it’s helping, tune what isn’t, and bring you new capabilities worth using, without rebuilding from scratch.</p></article></div></div></div></section>
-<section class="section shell" id="people"><div class="section-grid"><div class="section-label"><span class="index">02</span>Meet Zacky</div><div><h2>The people you meet<br>are the people who build.</h2><p class="intro">You work directly with us, from figuring out what’s worth changing to making sure it works for the people using it.</p><div class="people"><article class="person reveal"><div class="portrait-wrap"><img class="portrait" src="images/kara.jpg" alt="Kara Dedert" loading="lazy"></div><div class="person-text"><div class="person-heading"><h3>Kara Dedert</h3><span>Founder</span></div><p>I’m Kara Dedert, founder of Zacky. My background is in operations, and I like removing the bottlenecks that keep good people and ideas from moving forward. I help leaders see a different way to work, then use AI and automation to put it into practice.</p><p class="reviews"><a href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">★★★★★ Read client reviews on Google ↗</a></p></div></article><article class="person reveal"><div class="portrait-wrap"><img class="portrait" src="images/evelyn-web.jpg" alt="Evelyn" loading="lazy"></div><div class="person-text"><div class="person-heading"><h3>Evelyn</h3><span>Design &amp; implementation</span></div><p>Evelyn builds and connects the systems: the automations, the integrations, and the screens your team uses. She keeps each one working as your organization changes.</p></div></article></div></div></div></section>
-<section class="contact" id="conversation"><span id="contact"></span><div class="shell"><div class="contact-grid"><div><div class="label">Bring the bottleneck.</div><h2>Every job starts with a conversation.</h2><p>Bring one process that takes too much time, one recurring handoff that breaks down, or one idea you haven’t had room to pursue. We’ll talk about how it works today, what you want to change, and whether Zacky is the right partner to help.</p></div><form id="contact-form" name="contact" data-netlify="true"><input type="hidden" name="form-name" value="contact"><p class="form-intro">You don’t need a technical brief.<br>A problem, a question, or an idea is enough.</p><label>Your name<input name="name" autocomplete="name" required></label><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>What’s on your plate?<textarea name="message" placeholder="What keeps getting in the way? What would you like to make possible?"></textarea></label><button type="submit" id="cta-btn">Book a conversation <span aria-hidden="true">↗</span></button><div class="status" id="status" role="status" aria-live="polite"></div></form></div><footer class="foot"><span>© 2026 Zacky · Grand Rapids, Michigan</span><a href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">Google reviews ↗</a><a href="mailto:kara@zacky.co">kara@zacky.co ↗</a></footer></div></section></main><script>
-// Contact form: post to Netlify Forms ("contact"). Only report success when Netlify
-// actually accepted the POST; a 404 means the form isn't registered and the message is lost.
-document.getElementById('contact-form').addEventListener('submit',function(event){
-  event.preventDefault();
-  var form=event.target,btn=document.getElementById('cta-btn'),status=document.getElementById('status');
-  btn.disabled=true;status.textContent='Sending…';
-  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
-    .then(function(r){
-      if(!r.ok){throw new Error('form POST failed: '+r.status);}
-      status.textContent='Got it. We’ll be in touch soon.';
-      Array.prototype.forEach.call(form.querySelectorAll('input,textarea'),function(el){el.disabled=true;});
-    })
-    .catch(function(){status.textContent='Something went wrong. Try again, or email kara@zacky.co.';btn.disabled=false;});
-});
-</script><script>
-// Scroll reveal + count-up. Runs only when the head script set .anim (motion allowed).
-(function(){
-  if(!document.documentElement.classList.contains('anim'))return;
-  function count(el){
-    var to=parseFloat(el.dataset.count),dec=+(el.dataset.decimals||0),small=el.querySelector('small'),suffix=small?small.outerHTML:'',t0=null;
-    function step(t){t0=t0||t;var k=Math.min((t-t0)/1600,1),e=1-Math.pow(1-k,3);
-      el.innerHTML=(to*e).toFixed(dec)+suffix;if(k<1)requestAnimationFrame(step);}
-    requestAnimationFrame(step);
-  }
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
-    var n=e.target.querySelector('[data-count]');if(n)count(n);
-  });},{threshold:.25});
-  document.querySelectorAll('.reveal,.services').forEach(function(el){io.observe(el);});
-})();
-</script>
-</body></html>
+    /* Sections */
+    .section { padding: 104px 0; }
+    .band-warm {
+      background: var(--alabaster);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .band-rose {
+      background: var(--rose-tint);
+      border-top: 1px solid var(--rose-line);
+    }
+    @media (max-width: 760px) { .section { padding: 68px 0; } }
+
+    /* 2. WHAT WE BUILD — Typographic list + 6 distinct animated mini-UIs */
+    .build-split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.12fr);
+      gap: 60px;
+      align-items: center;
+      margin-top: 40px;
+    }
+    @media (max-width: 920px) {
+      .build-split { grid-template-columns: 1fr; gap: 36px; }
+    }
+    .cap-list { border-top: 1px solid var(--line-strong); }
+    .cap-btn {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      padding: 20px 4px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--soft);
+      transition: color 150ms ease, padding-left 150ms ease;
+    }
+    .cap-btn:hover { color: var(--ink); }
+    .cap-btn[aria-selected="true"] {
+      color: var(--ink);
+      padding-left: 10px;
+      border-bottom-color: var(--accent);
+    }
+    .cap-left { display: inline-flex; align-items: baseline; gap: 16px; }
+    .cap-idx {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      opacity: 0.55;
+    }
+    .cap-btn[aria-selected="true"] .cap-idx { opacity: 1; }
+    .cap-name {
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.2vw, 28px);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+    }
+    .cap-arrow {
+      font-size: 18px;
+      color: var(--accent);
+      opacity: 0;
+      transition: opacity 150ms ease, transform 150ms ease;
+    }
+    .cap-btn[aria-selected="true"] .cap-arrow { opacity: 1; transform: translateX(3px); }
+
+    /* Interactive Stage */
+    .stage-card {
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(26, 24, 23, 0.055);
+    }
+    .stage-chrome {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--soft);
+    }
+    .chrome-dots { display: inline-flex; gap: 6px; }
+    .chrome-dots i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--line-strong);
+      display: block;
+    }
+    .chrome-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ok);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .chrome-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--ok);
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    .stage-canvas {
+      background: var(--alabaster);
+      background-image: radial-gradient(rgba(122, 36, 50, 0.06) 1px, transparent 1px);
+      background-size: 18px 18px;
+      padding: 28px 26px;
+      min-height: 316px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .stage-panel { display: none; }
+    .stage-panel.active { display: block; animation: panelIn 320ms ease both; }
+    @keyframes panelIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: none; }
+    }
+    .stage-foot {
+      padding: 18px 24px;
+      font-size: 14.5px;
+      color: var(--muted);
+      background: var(--white);
+    }
+    .stage-foot strong { color: var(--ink); }
+
+    /* MINI-UI 01: Company Intelligence */
+    .intel-box {
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 6px 20px rgba(26, 24, 23, 0.04);
+    }
+    .intel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 14px;
+    }
+    .intel-head strong { font-size: 13.5px; color: var(--ink); }
+    .intel-head span { font-size: 11.5px; color: var(--soft); }
+    .intel-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .kpi-tile {
+      background: var(--alabaster);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .kpi-tile small { display: block; font-size: 10.5px; color: var(--soft); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi-tile b { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .kpi-tile.flag { background: var(--rose-tint); border-color: var(--rose-line); }
+    .kpi-tile.flag b { color: var(--accent); }
+    .spark-svg { width: 100%; height: 84px; display: block; overflow: visible; }
+    .spark-line {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 2.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      animation: drawLine 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .spark-area { fill: url(#wineGrad); opacity: 0; animation: fadeArea 1.2s ease 0.6s forwards; }
+    .spark-dot { fill: var(--accent); stroke: var(--white); stroke-width: 2.5; opacity: 0; animation: popDot 0.4s ease 1.7s forwards; }
+    @keyframes drawLine { to { stroke-dashoffset: 0; } }
+    @keyframes fadeArea { to { opacity: 1; } }
+    @keyframes popDot { to { opacity: 1; } }
+
+    /* MINI-UI 02: Private Team Chat */
+    .chat-frame {
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 6px 20px rgba(26, 24, 23, 0.04);
+    }
+    .chat-channel {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--soft);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+    }
+    .msg-user {
+      align-self: flex-end;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 13px;
+      padding: 10px 14px;
+      border-radius: 12px 12px 2px 12px;
+      max-width: 84%;
+      opacity: 0;
+      animation: msgSlide 0.35s ease 0.1s forwards;
+    }
+    .msg-typing {
+      display: inline-flex;
+      gap: 4px;
+      padding: 8px 12px;
+      background: var(--alabaster);
+      border-radius: 10px;
+      width: fit-content;
+      animation: hideTyping 0.2s ease 1.1s forwards;
+    }
+    .msg-typing span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--soft);
+      animation: bounceDot 0.9s infinite ease-in-out;
+    }
+    .msg-typing span:nth-child(2) { animation-delay: 0.15s; }
+    .msg-typing span:nth-child(3) { animation-delay: 0.3s; }
+    @keyframes bounceDot {
+      0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+      40% { transform: translateY(-4px); opacity: 1; }
+    }
+    @keyframes hideTyping { to { opacity: 0; height: 0; padding: 0; overflow: hidden; margin: -6px 0; } }
+    .msg-bot {
+      background: var(--alabaster);
+      border: 1px solid var(--line);
+      border-radius: 2px 12px 12px 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--ink);
+      opacity: 0;
+      animation: msgSlide 0.45s ease 1.15s forwards;
+    }
+    .cite-row { margin-top: 9px; display: flex; gap: 7px; flex-wrap: wrap; }
+    .cite-chip {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--rose-tint);
+      border: 1px solid var(--rose-line);
+      padding: 2px 8px;
+      border-radius: 99px;
+    }
+    @keyframes msgSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    /* MINI-UI 03: Streamlined Workflows */
+    .flow-box {
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 14px;
+      padding: 22px 18px;
+      box-shadow: 0 6px 20px rgba(26, 24, 23, 0.04);
+    }
+    .flow-svg { width: 100%; height: 210px; display: block; }
+    .flow-track { fill: none; stroke: var(--line-strong); stroke-width: 2; stroke-dasharray: 4 4; }
+    .flow-pulse { fill: var(--accent); filter: drop-shadow(0 0 4px rgba(122, 36, 50, 0.5)); }
+
+    /* MINI-UI 04: Live Ops Board */
+    .board-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .board-col {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 10px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .col-head {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--soft);
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+    .job-card {
+      background: var(--alabaster);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-size: 11.5px;
+    }
+    .job-card strong { display: block; color: var(--ink); font-size: 12px; }
+    .job-card span { color: var(--soft); font-size: 10.5px; }
+    .job-card.live-move {
+      background: var(--rose-tint);
+      border-color: var(--accent);
+      box-shadow: 0 6px 14px rgba(122, 36, 50, 0.12);
+      animation: cardSlide 4.2s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+      position: relative;
+      z-index: 2;
+    }
+    @keyframes cardSlide {
+      0%, 20% { transform: translateX(0); }
+      45%, 75% { transform: translateX(calc(100% + 20px)); background: var(--ok-bg); border-color: var(--ok); }
+      92%, 100% { transform: translateX(0); }
+    }
+
+    /* MINI-UI 05: Financial Reconciliation */
+    .recon-box {
+      position: relative;
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 14px;
+      padding: 16px 18px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(26, 24, 23, 0.04);
+    }
+    .scan-bar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      box-shadow: 0 0 12px rgba(122, 36, 50, 0.45);
+      top: 12%;
+      animation: scanSweep 3.4s ease-in-out infinite;
+    }
+    @keyframes scanSweep {
+      0% { top: 14%; opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { top: 88%; opacity: 0; }
+    }
+    .recon-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+    }
+    .recon-row:last-child { border-bottom: 0; }
+    .recon-row.alert-row {
+      background: var(--warn-bg);
+      border-radius: 8px;
+      margin-top: 6px;
+      padding: 10px;
+      border: 1px solid #F1D3B3;
+      animation: alertPulse 3.4s ease-in-out infinite;
+    }
+    @keyframes alertPulse {
+      0%, 60%, 100% { box-shadow: none; }
+      78% { box-shadow: 0 0 0 3px rgba(154, 77, 16, 0.18); }
+    }
+    .r-pill { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 99px; }
+    .r-pill.ok { background: var(--ok-bg); color: var(--ok); }
+    .r-pill.warn { background: var(--white); color: var(--warn); border: 1px solid #E5B98A; }
+
+    /* MINI-UI 06: Executive 7:00 AM Brief */
+    .brief-box {
+      background: var(--white);
+      border: 1px solid var(--line-strong);
+      border-radius: 14px;
+      padding: 18px 20px;
+      box-shadow: 0 6px 20px rgba(26, 24, 23, 0.04);
+    }
+    .brief-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brief-top strong { font-family: var(--serif); font-size: 16px; }
+    .brief-top span { font-size: 11.5px; color: var(--accent); font-weight: 600; }
+    .brief-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      background: var(--alabaster);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+      opacity: 0;
+      animation: msgSlide 0.4s ease forwards;
+    }
+    .brief-item:nth-child(2) { animation-delay: 0.15s; }
+    .brief-item:nth-child(3) { animation-delay: 0.35s; }
+    .brief-item:nth-child(4) { animation-delay: 0.55s; margin-bottom: 0; }
+    .brief-item strong { display: block; color: var(--ink); }
+    .brief-item small { color: var(--soft); font-size: 11px; }
+
+    /* 3. REAL RESULTS */
+    .proof-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .tabs {
+      display: inline-flex;
+      background: var(--alabaster);
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .tab {
+      background: transparent;
+      border: 0;
+      padding: 9px 16px;
+      border-radius: 7px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .tab[aria-selected="true"] { background: var(--accent); color: #FFFFFF; }
+
+    .case {
+      display: none;
+      border: 1px solid var(--line-strong);
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--white);
+    }
+    .case.active {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    }
+    @media (max-width: 840px) { .case.active { grid-template-columns: 1fr; } }
+    .case-main {
+      padding: 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    @media (max-width: 600px) { .case-main { padding: 26px 22px; } }
+    .case-tag {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .case-h {
+      font-family: var(--serif);
+      font-size: clamp(25px, 2.7vw, 33px);
+      line-height: 1.2;
+      margin: 0 0 14px;
+    }
+    .case-sub { margin: 0; font-size: 15.5px; color: var(--muted); max-width: 44ch; }
+    .case-quote {
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .case-quote span {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--sans);
+      font-style: normal;
+      font-size: 12.5px;
+      color: var(--soft);
+    }
+
+    .case-nums {
+      background: var(--rose-tint);
+      border-left: 1px solid var(--rose-line);
+      padding: 40px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+    }
+    @media (max-width: 840px) {
+      .case-nums { border-left: 0; border-top: 1px solid var(--rose-line); padding: 28px 22px; }
+    }
+    .num-row { padding-bottom: 20px; border-bottom: 1px solid var(--rose-line); }
+    .num-row:last-child { padding-bottom: 0; border-bottom: 0; }
+    .num-big {
+      font-family: var(--serif);
+      font-size: 40px;
+      line-height: 1;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 6px;
+    }
+    .num-label { font-size: 14px; color: var(--muted); }
+
+    /* 4. HOW IT WORKS */
+    .steps {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 2px solid var(--accent);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 44px;
+    }
+    @media (max-width: 820px) { .steps { grid-template-columns: 1fr; gap: 32px; } }
+    .giant {
+      font-family: var(--serif);
+      font-size: clamp(56px, 6vw, 84px);
+      line-height: 0.9;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+      display: block;
+      margin-bottom: 16px;
+    }
+    .step h3 { font-size: 22px; margin-bottom: 8px; }
+    .step p { margin: 0; font-size: 15px; color: var(--muted); max-width: 32ch; }
+
+    /* 5. FOUNDER + CONTACT */
+    .founder-bar {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+      padding: 28px 32px;
+      background: var(--white);
+      border: 1px solid var(--rose-line);
+      border-radius: 16px;
+      margin-bottom: 52px;
+    }
+    @media (max-width: 640px) { .founder-bar { grid-template-columns: 1fr; padding: 22px; gap: 18px; } }
+    .founder-img {
+      width: 120px;
+      height: 126px;
+      border-radius: 12px;
+      object-fit: cover;
+      object-position: center 22%;
+      border: 1px solid var(--line);
+    }
+    .founder-bar h3 { font-size: 24px; margin-bottom: 4px; }
+    .founder-bar p { margin: 6px 0 12px; font-size: 15px; color: var(--muted); max-width: 62ch; }
+
+    .contact-split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 56px;
+      align-items: start;
+    }
+    @media (max-width: 840px) { .contact-split { grid-template-columns: 1fr; gap: 32px; } }
+    .contact-sub { font-size: 16.5px; color: var(--muted); margin: 16px 0 26px; max-width: 40ch; }
+    .contact-meta { font-size: 14px; color: var(--muted); display: grid; gap: 6px; }
+    .contact-meta a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--rose-line);
+      text-underline-offset: 4px;
+    }
+
+    .form-box {
+      background: var(--white);
+      border: 1px solid var(--rose-line);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 14px 36px rgba(122, 36, 50, 0.05);
+    }
+    .form-stack { display: grid; gap: 16px; }
+    .field { display: grid; gap: 6px; font-size: 13px; font-weight: 600; }
+    .field input, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      background: var(--alabaster);
+      font-family: var(--sans);
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .field input:focus, .field textarea:focus {
+      background: var(--white);
+      border-color: var(--accent);
+      outline: none;
+    }
+    .field textarea { min-height: 96px; resize: vertical; }
+    .status { font-size: 13.5px; color: var(--accent); margin: 0; min-height: 18px; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 22px;
+      border-top: 1px solid var(--rose-line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .foot-links a:hover { color: var(--accent); }
+
+    @media (prefers-reduced-motion: reduce) {
+      #flock-canvas { display: none; }
+      * { animation: none !important; transition: none !important; }
+      .msg-user, .msg-bot, .brief-item, .spark-area, .spark-dot { opacity: 1 !important; }
+      .spark-line { stroke-dashoffset: 0 !important; }
+      .msg-typing { display: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://zacky.co/#business", "name": "Zacky", "url": "https://zacky.co", "email": "kara@zacky.co", "description": "Zacky works directly with executives, owner-led businesses, and organizations to build custom workflows, live ops boards, and private AI on the tools you already own.", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "16:00"}], "hasMap": "https://maps.google.com/?cid=16050504576699784308", "sameAs": ["https://g.page/r/CXTc-I_f2L7eECE", "https://maps.google.com/?cid=16050504576699784308"], "founder": {"@type": "Person", "@id": "https://zacky.co/#kara-dedert", "name": "Kara Dedert", "jobTitle": "Founder", "worksFor": {"@id": "https://zacky.co/#business"}, "url": "https://zacky.co/#people", "sameAs": ["https://www.linkedin.com/in/kara-dedert-b73a9975"]}}</script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <div class="nav-wrap">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span class="brand-name">Zacky</span>
+      </a>
+      <div class="nav-links">
+        <a class="hide-sm" href="#build">What we build</a>
+        <a class="hide-sm" href="#results">Results</a>
+        <a class="hide-sm" href="#how">How it works</a>
+        <a class="hide-sm" href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">Reviews &#8599;</a>
+        <a class="nav-cta" href="#conversation">Book a conversation &#8599;</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- 1. HERO -->
+    <header class="hero" id="hero">
+      <canvas id="flock-canvas" aria-hidden="true"></canvas>
+      <div class="shell hero-content">
+        <p class="kicker">Grand Rapids, MI · Operations &amp; Practical AI</p>
+        <h1>Your business shouldn't stop <em>when one person is out.</em></h1>
+        <p class="hero-sub">Custom workflows, live ops boards, and private AI—built directly on the tools you already own.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#conversation">Book a conversation &#8599;</a>
+          <a class="review-link" href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">
+            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="ul">Read client reviews</span> &#8599;
+          </a>
+        </div>
+
+        <div class="trust-strip">
+          <span>Zero rip-and-replace</span>
+          <span>Human approval before anything sends</span>
+          <span>Runs inside your own accounts</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. WHAT WE BUILD -->
+    <section class="band-warm section" id="build" aria-labelledby="build-title">
+      <div class="shell">
+        <p class="kicker">What we build</p>
+        <h2 id="build-title">Systems tailored to <em>how you actually run.</em></h2>
+
+        <div class="build-split">
+          <div class="cap-list" role="tablist" aria-label="Capabilities">
+            <button class="cap-btn" role="tab" aria-selected="true" data-stage="s1" data-title="Portfolio Pulse · 7:00 AM">
+              <span class="cap-left"><span class="cap-idx">01</span><span class="cap-name">Company intelligence</span></span>
+              <span class="cap-arrow">&#8594;</span>
+            </button>
+            <button class="cap-btn" role="tab" aria-selected="false" data-stage="s2" data-title="Google Chat · Internal Assistant">
+              <span class="cap-left"><span class="cap-idx">02</span><span class="cap-name">Private team chat</span></span>
+              <span class="cap-arrow">&#8594;</span>
+            </button>
+            <button class="cap-btn" role="tab" aria-selected="false" data-stage="s3" data-title="Approval-First Pipeline">
+              <span class="cap-left"><span class="cap-idx">03</span><span class="cap-name">Streamlined workflows</span></span>
+              <span class="cap-arrow">&#8594;</span>
+            </button>
+            <button class="cap-btn" role="tab" aria-selected="false" data-stage="s4" data-title="Live Shop Ops Board">
+              <span class="cap-left"><span class="cap-idx">04</span><span class="cap-name">Live ops boards</span></span>
+              <span class="cap-arrow">&#8594;</span>
+            </button>
+            <button class="cap-btn" role="tab" aria-selected="false" data-stage="s5" data-title="QuickBooks &amp; Payroll Audit">
+              <span class="cap-left"><span class="cap-idx">05</span><span class="cap-name">Financial reconciliation</span></span>
+              <span class="cap-arrow">&#8594;</span>
+            </button>
+            <button class="cap-btn" role="tab" aria-selected="false" data-stage="s6" data-title="Executive Morning Brief">
+              <span class="cap-left"><span class="cap-idx">06</span><span class="cap-name">Executive working systems</span></span>
+              <span class="cap-arrow">&#8594;</span>
+            </button>
+          </div>
+
+          <div class="stage-card">
+            <div class="stage-chrome">
+              <span class="chrome-dots"><i></i><i></i><i></i></span>
+              <span id="chrome-title">Portfolio Pulse · 7:00 AM</span>
+              <span class="chrome-badge">Live</span>
+            </div>
+
+            <div class="stage-canvas">
+              <div class="stage-panel active" id="s1">
+                <div class="intel-box">
+                  <div class="intel-head">
+                    <strong>Executive Portfolio View</strong>
+                    <span>Auto-synced · QuickBooks + CRM</span>
+                  </div>
+                  <div class="intel-kpis">
+                    <div class="kpi-tile"><small>Tracked</small><b>368</b></div>
+                    <div class="kpi-tile"><small>Run time</small><b>19s</b></div>
+                    <div class="kpi-tile flag"><small>Flagged</small><b>3 items</b></div>
+                  </div>
+                  <svg class="spark-svg" viewBox="0 0 360 84" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="wineGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#7A2432" stop-opacity="0.18"/>
+                        <stop offset="100%" stop-color="#7A2432" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path class="spark-area" d="M 4 68 L 58 60 L 116 64 L 174 42 L 232 46 L 290 24 L 352 14 L 352 82 L 4 82 Z"/>
+                    <path class="spark-line" d="M 4 68 L 58 60 L 116 64 L 174 42 L 232 46 L 290 24 L 352 14"/>
+                    <circle class="spark-dot" cx="352" cy="14" r="5"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="stage-panel" id="s2">
+                <div class="chat-frame">
+                  <div class="chat-channel">
+                    <span># program-team</span>
+                    <span>Role-gated · Read-only CRM</span>
+                  </div>
+                  <div class="msg-user">What's our approval threshold for multi-year renewals?</div>
+                  <div class="msg-typing"><span></span><span></span><span></span></div>
+                  <div class="msg-bot">
+                    Renewals over <strong>$50,000</strong> require committee review before docket close. Two active partner records match this cycle.
+                    <div class="cite-row">
+                      <span class="cite-chip">Policy §4.2</span>
+                      <span class="cite-chip">CRM · 2 records</span>
+                      <span class="cite-chip">Verified</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-panel" id="s3">
+                <div class="flow-box">
+                  <svg class="flow-svg" viewBox="0 0 420 210" aria-hidden="true">
+                    <path id="wfPath" class="flow-track" d="M 70 46 L 210 46 Q 240 46 240 76 L 240 134 Q 240 164 270 164 L 350 164"/>
+                    <circle class="flow-pulse" r="5.5">
+                      <animateMotion dur="3.4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.2 1">
+                        <mpath href="#wfPath"/>
+                      </animateMotion>
+                    </circle>
+                    <rect x="12" y="18" width="128" height="56" rx="10" fill="#FAF8F5" stroke="#D7CFC4"/>
+                    <text x="26" y="42" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#1A1817">Field Intake</text>
+                    <text x="26" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#8C847C">Logged once</text>
+                    <rect x="176" y="77" width="128" height="56" rx="10" fill="#FFFFFF" stroke="#7A2432" stroke-width="1.4"/>
+                    <text x="190" y="101" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#7A2432">Rules &amp; Check</text>
+                    <text x="190" y="119" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#5F5953">Catches typos</text>
+                    <rect x="278" y="136" width="130" height="56" rx="10" fill="#FBF4F5" stroke="#E8CFD3"/>
+                    <text x="292" y="160" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#1A1817">Human Sign-Off</text>
+                    <text x="292" y="178" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#7A2432">Drafts wait for you</text>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="stage-panel" id="s4">
+                <div class="board-grid">
+                  <div class="board-col">
+                    <div class="col-head"><span>Scheduled</span><span>14</span></div>
+                    <div class="job-card"><strong>#20812 · Monument</strong><span>Thu · Crew A</span></div>
+                    <div class="job-card"><strong>#20819 · Facade</strong><span>Fri · Crew B</span></div>
+                  </div>
+                  <div class="board-col">
+                    <div class="col-head"><span>In Field</span><span>6</span></div>
+                    <div class="job-card live-move"><strong>#20757 · Install</strong><span>Photos synced &#8594;</span></div>
+                    <div class="job-card"><strong>#20794 · Wiring</strong><span>On site</span></div>
+                  </div>
+                  <div class="board-col">
+                    <div class="col-head"><span>Ready to Bill</span><span>9</span></div>
+                    <div class="job-card"><strong>#20740 · Pylon</strong><span>Verified &#10003;</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-panel" id="s5">
+                <div class="recon-box">
+                  <div class="scan-bar"></div>
+                  <div class="recon-row">
+                    <span><strong>Pay Period 18</strong> · 75 staff rows</span>
+                    <span class="r-pill ok">Matched &#10003;</span>
+                  </div>
+                  <div class="recon-row">
+                    <span><strong>QuickBooks Register</strong> · 368 props</span>
+                    <span class="r-pill ok">Matched &#10003;</span>
+                  </div>
+                  <div class="recon-row">
+                    <span><strong>Active Roster Check</strong> · 22 termed</span>
+                    <span class="r-pill warn">Flagged</span>
+                  </div>
+                  <div class="recon-row alert-row">
+                    <span><strong>YTD Comp Total</strong> · Variance detected</span>
+                    <span class="r-pill warn">$130K caught</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-panel" id="s6">
+                <div class="brief-box">
+                  <div class="brief-top">
+                    <strong>7:00 AM Executive Brief</strong>
+                    <span>48 emails &#8594; 3 decisions</span>
+                  </div>
+                  <div class="brief-item">
+                    <div><strong>1. Vendor renewal needs sign-off</strong><small>Draft reply waiting in Gmail</small></div>
+                    <span class="r-pill ok">Draft ready</span>
+                  </div>
+                  <div class="brief-item">
+                    <div><strong>2. Inventory exception on 3 units</strong><small>Linked to QuickBooks row</small></div>
+                    <span class="r-pill warn">Review</span>
+                  </div>
+                  <div class="brief-item">
+                    <div><strong>3. Weekly ops pulse clean</strong><small>Zero missed handoffs</small></div>
+                    <span class="r-pill ok">On track</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-foot" id="stage-caption">
+              <strong>No Friday spreadsheet assembly.</strong> Live views pulled straight from your own records.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. REAL RESULTS -->
+    <section class="section" id="results" aria-labelledby="results-title">
+      <div class="shell">
+        <div class="proof-top">
+          <div>
+            <p class="kicker">Real systems running now</p>
+            <h2 id="results-title">Measured in <em>real operations.</em></h2>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Client proof">
+            <button class="tab" role="tab" aria-selected="true" data-case="c-re">Real Estate</button>
+            <button class="tab" role="tab" aria-selected="false" data-case="c-fab">Fabrication Shop</button>
+            <button class="tab" role="tab" aria-selected="false" data-case="c-np">Grantmaking Team</button>
+          </div>
+        </div>
+
+        <article class="case active" id="c-re">
+          <div class="case-main">
+            <div>
+              <div class="case-tag">Property &amp; Real Estate · ~60 staff</div>
+              <h3 class="case-h">Hour-long inventory reports and payroll closes, automated before 8 a.m.</h3>
+              <p class="case-sub">Daily reconciliation against QuickBooks across 50+ entities—zero manual spreadsheets.</p>
+            </div>
+            <div class="case-quote">
+              “Unbelievable.”
+              <span>Finance lead, on the payroll reconciliation build</span>
+            </div>
+          </div>
+          <div class="case-nums">
+            <div class="num-row">
+              <div class="num-big">19 sec</div>
+              <div class="num-label">368 properties reconciled daily</div>
+            </div>
+            <div class="num-row">
+              <div class="num-big">78</div>
+              <div class="num-label">QuickBooks discrepancies surfaced</div>
+            </div>
+            <div class="num-row">
+              <div class="num-big">$130K</div>
+              <div class="num-label">Missing payroll total caught</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="c-fab">
+          <div class="case-main">
+            <div>
+              <div class="case-tag">Sign &amp; Fabrication Shop · ~25 staff</div>
+              <h3 class="case-h">Field reports straight onto the live shop board—no three-day email lag.</h3>
+              <p class="case-sub">Installer notes, install calendars, and job numbers stay current without retyping.</p>
+            </div>
+            <div class="case-quote">
+              “I'm just going to keep going, because it's nothing but benefits.”
+              <span>Operations manager</span>
+            </div>
+          </div>
+          <div class="case-nums">
+            <div class="num-row">
+              <div class="num-big">148</div>
+              <div class="num-label">Field reports logged automatically</div>
+            </div>
+            <div class="num-row">
+              <div class="num-big">11</div>
+              <div class="num-label">Mistyped job numbers caught pre-billing</div>
+            </div>
+            <div class="num-row">
+              <div class="num-big">90%</div>
+              <div class="num-label">Active shop jobs covered</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="c-np">
+          <div class="case-main">
+            <div>
+              <div class="case-tag">Grantmaking &amp; Nonprofit Team</div>
+              <h3 class="case-h">One private Google Chat assistant wired to live CRM records and policy.</h3>
+              <p class="case-sub">Answers staff questions with source links, role-based access, and a weekday morning brief.</p>
+            </div>
+            <div class="case-quote">
+              Built inside the workspace tools the team already owned.
+              <span>Internal operations deployment</span>
+            </div>
+          </div>
+          <div class="case-nums">
+            <div class="num-row">
+              <div class="num-big">11</div>
+              <div class="num-label">Live CRM objects queried read-only</div>
+            </div>
+            <div class="num-row">
+              <div class="num-big">17</div>
+              <div class="num-label">Policy handbook sections indexed</div>
+            </div>
+            <div class="num-row">
+              <div class="num-big">100%</div>
+              <div class="num-label">Role permissions enforced in code</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS -->
+    <section class="band-warm section" id="how" aria-labelledby="how-title">
+      <div class="shell">
+        <p class="kicker">How it works</p>
+        <h2 id="how-title">One piece at a time. <em>No consulting fog.</em></h2>
+
+        <div class="steps">
+          <article class="step">
+            <span class="giant">01</span>
+            <h3>Walkthrough</h3>
+            <p>Two sessions inside your real files. You keep the prioritized plan either way.</p>
+          </article>
+          <article class="step">
+            <span class="giant">02</span>
+            <h3>Build</h3>
+            <p>We ship the highest-leverage system first on your own tools—guardrails built in.</p>
+          </article>
+          <article class="step">
+            <span class="giant">03</span>
+            <h3>Keep it sharp</h3>
+            <p>Monitored, audited against source records, and tuned as your business grows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FOUNDER + CONVERSATION -->
+    <section class="band-rose section" id="conversation" aria-labelledby="contact-title">
+      <span id="contact"></span>
+      <div class="shell">
+        <div class="founder-bar" id="people">
+          <img class="founder-img" src="images/kara.jpg" alt="Kara Dedert, Founder of Zacky" loading="lazy">
+          <div>
+            <h3>Kara Dedert · Founder</h3>
+            <p>Based in Grand Rapids, MI. You work directly with me—from mapping what's slowing your team down to building the systems that clear it.</p>
+            <a class="review-link" href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="ul">Read client reviews on Google</span> &#8599;
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-split">
+          <div>
+            <p class="kicker">Start here</p>
+            <h2 id="contact-title">Bring one bottleneck.<br><em>Let's clear it.</em></h2>
+            <p class="contact-sub">No technical brief needed. Tell me what's eating your team's time and we'll see if Zacky is a fit.</p>
+            <div class="contact-meta">
+              <div><a href="mailto:kara@zacky.co">kara@zacky.co</a></div>
+              <div>Grand Rapids, MI · In person or remote</div>
+              <div>Mon–Fri, 8:00 AM – 4:00 PM ET</div>
+            </div>
+          </div>
+
+          <div class="form-box">
+            <form class="form-stack" id="contact-form" name="contact" data-netlify="true">
+              <input type="hidden" name="form-name" value="contact">
+              <label class="field">Your name
+                <input name="name" type="text" autocomplete="name" placeholder="Jordan Ellis" required>
+              </label>
+              <label class="field">Email
+                <input name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+              </label>
+              <label class="field">What's in the way?
+                <textarea name="message" placeholder="One report, handoff, or bottleneck you want off your plate."></textarea>
+              </label>
+              <button class="btn-primary" type="submit" id="cta-btn" style="justify-content:center;">Book a conversation &#8599;</button>
+              <p class="status" id="status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <footer>
+          <span>&copy; 2026 Zacky · Grand Rapids, MI</span>
+          <div class="foot-links">
+            <a href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">Google reviews &#8599;</a>
+            <a href="/michigan-health-guide/">Michigan Parent Guide</a>
+            <a href="mailto:kara@zacky.co">kara@zacky.co</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Contact form: post to Netlify Forms ("contact"). Only report success when Netlify
+    // actually accepted the POST; a 404 means the form isn't registered and the message is lost.
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      var form = event.target, btn = document.getElementById('cta-btn'), status = document.getElementById('status');
+      btn.disabled = true;
+      status.textContent = 'Sending\u2026';
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then(function (r) {
+          if (!r.ok) { throw new Error('form POST failed: ' + r.status); }
+          status.textContent = 'Got it. I\u2019ll be in touch soon.';
+          Array.prototype.forEach.call(form.querySelectorAll('input,textarea'), function (el) { el.disabled = true; });
+        })
+        .catch(function () {
+          status.textContent = 'Something went wrong. Try again, or email kara@zacky.co.';
+          btn.disabled = false;
+        });
+    });
+
+    // Technical Synthesis Streamlines (emerging from many directions on the left, converging early & accelerating up-right)
+    (function () {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var canvas = document.getElementById('flock-canvas');
+      var hero = document.getElementById('hero');
+      if (!canvas || !hero) return;
+      var ctx = canvas.getContext('2d');
+      var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var mouse = { x: -999, y: -999, active: false };
+      var count = 58;
+      var streams = [];
+
+      function resize() {
+        var r = hero.getBoundingClientRect();
+        W = r.width; H = r.height;
+        canvas.width = W * dpr;
+        canvas.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function bezierPoint(t, p0, p1, p2, p3) {
+        var u = 1 - t;
+        var tt = t * t, uu = u * u;
+        var uuu = uu * u, ttt = tt * t;
+        return {
+          x: uuu * p0.x + 3 * uu * t * p1.x + 3 * u * tt * p2.x + ttt * p3.x,
+          y: uuu * p0.y + 3 * uu * t * p1.y + 3 * u * tt * p2.y + ttt * p3.y
+        };
+      }
+
+      function makeStream(randomProgress) {
+        var side = Math.random();
+        var sx, sy, c1x, c1y;
+        if (side < 0.45) {
+          sx = -40;
+          sy = H * (0.04 + Math.random() * 0.92);
+          c1x = W * (0.22 + Math.random() * 0.16);
+          c1y = sy + (Math.random() - 0.5) * H * 0.35;
+        } else if (side < 0.72) {
+          sx = W * (0.02 + Math.random() * 0.38);
+          sy = -30;
+          c1x = sx + W * 0.16;
+          c1y = H * (0.25 + Math.random() * 0.2);
+        } else {
+          sx = W * (0.02 + Math.random() * 0.38);
+          sy = H + 30;
+          c1x = sx + W * 0.16;
+          c1y = H * (0.55 + Math.random() * 0.2);
+        }
+
+        var laneOffset = (Math.random() - 0.5) * 22;
+        var pinchX = W * (0.44 + Math.random() * 0.08);
+        var pinchY = H * 0.50 + laneOffset * 0.9;
+        var ex = W + 70;
+        var ey = H * 0.10 + laneOffset;
+
+        return {
+          p0: { x: sx, y: sy },
+          p1: { x: c1x, y: c1y },
+          p2: { x: pinchX, y: pinchY },
+          p3: { x: ex, y: ey },
+          t: randomProgress ? Math.random() : -Math.random() * 0.22,
+          baseSpeed: 0.0014 + Math.random() * 0.0011,
+          len: 0.04 + Math.random() * 0.032,
+          wine: Math.random() < 0.58,
+          width: 1.1 + Math.random() * 0.65
+        };
+      }
+
+      function init() {
+        resize();
+        streams = [];
+        for (var i = 0; i < count; i++) streams.push(makeStream(true));
+      }
+
+      hero.addEventListener('mousemove', function (e) {
+        var r = hero.getBoundingClientRect();
+        mouse.x = e.clientX - r.left;
+        mouse.y = e.clientY - r.top;
+        mouse.active = true;
+      });
+      hero.addEventListener('mouseleave', function () { mouse.active = false; });
+      window.addEventListener('resize', resize);
+
+      var time = 0;
+      function step() {
+        time += 0.008;
+        ctx.clearRect(0, 0, W, H);
+
+        for (var g = 0; g < streams.length; g += 4) {
+          var sg = streams[g];
+          ctx.beginPath();
+          ctx.moveTo(sg.p0.x, sg.p0.y);
+          ctx.bezierCurveTo(sg.p1.x, sg.p1.y, sg.p2.x, sg.p2.y, sg.p3.x, sg.p3.y);
+          ctx.strokeStyle = 'rgba(122, 36, 50, 0.035)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+
+        for (var i = 0; i < streams.length; i++) {
+          var s = streams[i];
+          var boost = s.t > 0 ? (1 + Math.pow(Math.min(1, s.t), 2.1) * 2.5) : 1;
+          s.t += s.baseSpeed * boost;
+          var dynLen = s.len * (0.85 + Math.pow(Math.max(0, Math.min(1, s.t)), 1.8) * 1.15);
+          if (s.t - dynLen > 1.02) {
+            streams[i] = makeStream(false);
+            continue;
+          }
+          if (s.t < 0) continue;
+
+          var tHead = Math.min(1, s.t);
+          var tTail = Math.max(0, s.t - dynLen);
+          if (tHead <= tTail) continue;
+
+          var pts = [];
+          var segs = 8;
+          for (var k = 0; k <= segs; k++) {
+            var tk = tTail + ((tHead - tTail) * k) / segs;
+            var pt = bezierPoint(tk, s.p0, s.p1, s.p2, s.p3);
+            pt.y += Math.sin(pt.x * 0.004 - time * 1.4) * 8 * tk;
+            if (mouse.active) {
+              var mdx = pt.x - mouse.x, mdy = pt.y - mouse.y;
+              var md = Math.hypot(mdx, mdy);
+              if (md < 110 && md > 1) {
+                pt.y += (mdy / md) * (1 - md / 110) * 14;
+              }
+            }
+            pts.push(pt);
+          }
+
+          var head = pts[pts.length - 1];
+          var prev = pts[pts.length - 2];
+          var ang = Math.atan2(head.y - prev.y, head.x - prev.x);
+
+          var fadeIn = Math.min(1, s.t * 4);
+          var fadeOut = Math.min(1, (1.02 - s.t) * 5);
+          var zoneBoost = 0.28 + 0.72 * Math.max(0, Math.min(1, (head.x - W * 0.18) / (W * 0.45)));
+          var alpha = (s.wine ? 0.42 : 0.26) * fadeIn * fadeOut * zoneBoost;
+          if (alpha <= 0.01) continue;
+
+          var rgb = s.wine ? '122, 36, 50' : '95, 89, 83';
+
+          var grad = ctx.createLinearGradient(pts[0].x, pts[0].y, head.x, head.y);
+          grad.addColorStop(0, 'rgba(' + rgb + ', 0)');
+          grad.addColorStop(1, 'rgba(' + rgb + ', ' + alpha + ')');
+
+          ctx.beginPath();
+          ctx.moveTo(pts[0].x, pts[0].y);
+          for (var m = 1; m < pts.length; m++) ctx.lineTo(pts[m].x, pts[m].y);
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = s.width;
+          ctx.lineCap = 'round';
+          ctx.stroke();
+
+          var ah = 4.2 + s.width;
+          ctx.beginPath();
+          ctx.moveTo(head.x - Math.cos(ang - 0.52) * ah, head.y - Math.sin(ang - 0.52) * ah);
+          ctx.lineTo(head.x, head.y);
+          ctx.lineTo(head.x - Math.cos(ang + 0.52) * ah, head.y - Math.sin(ang + 0.52) * ah);
+          ctx.strokeStyle = 'rgba(' + rgb + ', ' + Math.min(1, alpha * 1.25) + ')';
+          ctx.lineWidth = s.width;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.stroke();
+        }
+
+        requestAnimationFrame(step);
+      }
+
+      init();
+      requestAnimationFrame(step);
+    })();
+
+    // Capability Switcher + Proof Tabs
+    (function () {
+      var captions = {
+        s1: '<strong>No Friday spreadsheet assembly.</strong> Live views pulled straight from your own records.',
+        s2: '<strong>Answers inside Google Chat or Slack.</strong> Source-linked and role-gated in code.',
+        s3: '<strong>Enter it once.</strong> Routine handoffs move automatically; people approve exceptions.',
+        s4: '<strong>One live shop board.</strong> Active jobs, schedules, and bottlenecks in one glance.',
+        s5: '<strong>Catch errors before close.</strong> Automated checks across QuickBooks and payroll.',
+        s6: '<strong>Start the day clear.</strong> A 7:00 a.m. decisions-first brief inside your own workspace.'
+      };
+      var capBtns = document.querySelectorAll('.cap-btn');
+      var panels = document.querySelectorAll('.stage-panel');
+      var capOut = document.getElementById('stage-caption');
+      var chromeTitle = document.getElementById('chrome-title');
+
+      function activateCap(btn) {
+        var id = btn.getAttribute('data-stage');
+        if (btn.getAttribute('aria-selected') === 'true') return;
+        capBtns.forEach(function (b) { b.setAttribute('aria-selected', 'false'); });
+        panels.forEach(function (p) { p.classList.remove('active'); });
+        btn.setAttribute('aria-selected', 'true');
+        var el = document.getElementById(id);
+        if (el) { void el.offsetWidth; el.classList.add('active'); }
+        if (capOut && captions[id]) capOut.innerHTML = captions[id];
+        if (chromeTitle) chromeTitle.textContent = btn.getAttribute('data-title') || '';
+      }
+
+      capBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () { activateCap(btn); });
+        btn.addEventListener('mouseenter', function () { activateCap(btn); });
+      });
+
+      var tabs = document.querySelectorAll('.tab');
+      var cases = document.querySelectorAll('.case');
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          var id = t.getAttribute('data-case');
+          tabs.forEach(function (x) { x.setAttribute('aria-selected', 'false'); });
+          cases.forEach(function (c) { c.classList.remove('active'); });
+          t.setAttribute('aria-selected', 'true');
+          var el = document.getElementById(id);
+          if (el) el.classList.add('active');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
