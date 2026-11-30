@@ -273,18 +273,24 @@
     }
     .band-rose h2, .band-rose h3 { color: #FFFFFF; }
     .band-rose h2 em {
-      color: #A8B1C2;
-      background: linear-gradient(110deg, #8B94A6 25%, #FFFFFF 50%, #8B94A6 75%);
+      color: #D4A853;
+      background: linear-gradient(110deg, #B68A38 22%, #F5DFAC 50%, #B68A38 78%);
       background-size: 240% 100%;
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
-      animation: silverSweep 6.5s ease-in-out infinite;
+      animation: goldSweep 6.5s ease-in-out infinite;
     }
-    @keyframes silverSweep {
-      0% { background-position: 120% 0; }
-      50% { background-position: -20% 0; }
-      100% { background-position: 120% 0; }
+    .band-rose h2 .dot {
+      color: #B4374C;
+      font-style: normal;
+      -webkit-text-fill-color: #B4374C;
+      text-shadow: 0 0 14px rgba(180, 55, 76, 0.35);
+    }
+    @keyframes goldSweep {
+      0% { background-position: 120% 0; opacity: 0.84; }
+      50% { background-position: -20% 0; opacity: 1; }
+      100% { background-position: 120% 0; opacity: 0.84; }
     }
     .band-rose .kicker {
       color: #D4A853;
@@ -933,7 +939,7 @@
     @media (prefers-reduced-motion: reduce) {
       #flock-canvas { display: none; }
       * { animation: none !important; transition: none !important; }
-      .band-rose h2 em { -webkit-text-fill-color: #9FA8B8 !important; background: none !important; }
+      .band-rose h2 em { -webkit-text-fill-color: #D4A853 !important; background: none !important; opacity: 1 !important; }
       .msg-user, .msg-bot, .brief-item, .spark-area, .spark-dot { opacity: 1 !important; }
       .spark-line { stroke-dashoffset: 0 !important; }
       .msg-typing { display: none !important; }
@@ -1311,7 +1317,7 @@
         <div class="contact-split">
           <div>
             <p class="kicker">Start here</p>
-            <h2 id="contact-title">Bring one bottleneck.<br><em>Let's clear it.</em></h2>
+            <h2 id="contact-title">Bring one bottleneck.<br><em>Let's clear it</em><span class="dot">.</span></h2>
             <p class="contact-sub">No technical brief needed. Tell me what's eating your team's time and we'll see if Zacky is a fit.</p>
             <div class="contact-meta">
               <div><a href="mailto:kara@zacky.co">kara@zacky.co</a></div>
