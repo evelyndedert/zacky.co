@@ -13,21 +13,23 @@
   <style>
     :root {
       --white: #FFFFFF;
-      --alabaster: #FAF8F5;
-      --rose-tint: #FBF4F5;
-      --rose-line: #E8CFD3;
-      --line: #E8E2DA;
-      --line-strong: #D7CFC4;
-      --ink: #1A1817;
-      --muted: #5F5953;
-      --soft: #8C847C;
+      --alabaster: #F6F7F9;
+      --rose-tint: #F6F7F9;
+      --rose-line: #E2E5EC;
+      --line: #E5E7EB;
+      --line-strong: #D5D9E2;
+      --ink: #0F1115;
+      --muted: #525866;
+      --soft: #7C8494;
       --accent: #7A2432;
       --accent-dark: #5C1A25;
+      --obsidian: #111317;
       --ok: #1E6B45;
       --ok-bg: #EEF7F1;
       --warn: #9A4D10;
       --warn-bg: #FDF4EC;
       --star: #B57A1F;
+      --shadow-card: 0 2px 6px rgba(15, 17, 21, 0.035), 0 16px 38px rgba(15, 17, 21, 0.065);
       --serif: 'Lora', Georgia, Cambria, serif;
       --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --max: 1200px;
@@ -86,15 +88,29 @@
       justify-content: space-between;
       gap: 20px;
     }
-    .brand { display: inline-flex; align-items: baseline; gap: 9px; }
-    .brand-mark {
+    .brand { display: inline-flex; align-items: center; gap: 11px; }
+    .brand-tile {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--obsidian);
+      color: #FFFFFF;
       font-family: var(--serif);
-      font-size: 28px;
+      font-size: 20px;
       font-weight: 600;
-      color: var(--accent);
       line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(15, 17, 21, 0.16);
     }
-    .brand-name { font-size: 18px; font-weight: 700; letter-spacing: -0.025em; }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
     .nav-links {
       display: flex;
       align-items: center;
@@ -251,9 +267,19 @@
       border-bottom: 1px solid var(--line);
     }
     .band-rose {
-      background: var(--rose-tint);
-      border-top: 1px solid var(--rose-line);
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-top: 1px solid #1E222B;
     }
+    .band-rose h2, .band-rose h3 { color: #FFFFFF; }
+    .band-rose h2 em { color: #E598A4; }
+    .band-rose .kicker { color: #E598A4; }
+    .band-rose .kicker::before { background: #E598A4; }
+    .band-rose .contact-sub, .band-rose .contact-meta { color: #A0A6B4; }
+    .band-rose .contact-meta a { color: #FFFFFF; text-decoration-color: rgba(255,255,255,0.3); }
+    .band-rose .contact-meta a:hover { color: #E598A4; }
+    .band-rose footer { border-top-color: #242934; color: #8D95A5; }
+    .band-rose .foot-links a:hover { color: #FFFFFF; }
     @media (max-width: 760px) { .section { padding: 68px 0; } }
 
     /* 2. WHAT WE BUILD — Typographic list + 6 distinct animated mini-UIs */
@@ -315,10 +341,10 @@
     /* Interactive Stage */
     .stage-card {
       background: var(--white);
-      border: 1px solid var(--line-strong);
+      border: 1px solid var(--line);
       border-radius: 18px;
       overflow: hidden;
-      box-shadow: 0 18px 44px rgba(26, 24, 23, 0.055);
+      box-shadow: var(--shadow-card);
     }
     .stage-chrome {
       display: flex;
@@ -691,10 +717,11 @@
 
     .case {
       display: none;
-      border: 1px solid var(--line-strong);
+      border: 1px solid var(--line);
       border-radius: 18px;
       overflow: hidden;
       background: var(--white);
+      box-shadow: var(--shadow-card);
     }
     .case.active {
       display: grid;
@@ -794,10 +821,11 @@
       gap: 28px;
       align-items: center;
       padding: 28px 32px;
-      background: var(--white);
-      border: 1px solid var(--rose-line);
+      background: #181B22;
+      border: 1px solid #282D38;
       border-radius: 16px;
       margin-bottom: 52px;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.22);
     }
     @media (max-width: 640px) { .founder-bar { grid-template-columns: 1fr; padding: 22px; gap: 18px; } }
     .founder-img {
@@ -806,10 +834,13 @@
       border-radius: 12px;
       object-fit: cover;
       object-position: center 22%;
-      border: 1px solid var(--line);
+      border: 1px solid #2E3440;
     }
-    .founder-bar h3 { font-size: 24px; margin-bottom: 4px; }
-    .founder-bar p { margin: 6px 0 12px; font-size: 15px; color: var(--muted); max-width: 62ch; }
+    .founder-bar h3 { font-size: 24px; margin-bottom: 4px; color: #FFFFFF; }
+    .founder-bar p { margin: 6px 0 12px; font-size: 15px; color: #B4BAC7; max-width: 62ch; }
+    .founder-bar .review-link { color: #FFFFFF; }
+    .founder-bar .review-link .ul { text-decoration-color: rgba(255, 255, 255, 0.35); }
+    .founder-bar .review-link:hover .ul { color: #E598A4; text-decoration-color: #E598A4; }
 
     .contact-split {
       display: grid;
@@ -830,10 +861,11 @@
 
     .form-box {
       background: var(--white);
-      border: 1px solid var(--rose-line);
+      color: var(--ink);
+      border: 1px solid #282D38;
       border-radius: 16px;
       padding: 32px;
-      box-shadow: 0 14px 36px rgba(122, 36, 50, 0.05);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.28);
     }
     .form-stack { display: grid; gap: 16px; }
     .field { display: grid; gap: 6px; font-size: 13px; font-weight: 600; }
@@ -886,7 +918,7 @@
   <div class="nav-wrap">
     <nav class="shell nav" aria-label="Main navigation">
       <a class="brand" href="#">
-        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span class="brand-tile" aria-hidden="true">Z</span>
         <span class="brand-name">Zacky</span>
       </a>
       <div class="nav-links">
@@ -1019,14 +1051,14 @@
                         <mpath href="#wfPath"/>
                       </animateMotion>
                     </circle>
-                    <rect x="12" y="18" width="128" height="56" rx="10" fill="#FAF8F5" stroke="#D7CFC4"/>
-                    <text x="26" y="42" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#1A1817">Field Intake</text>
-                    <text x="26" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#8C847C">Logged once</text>
+                    <rect x="12" y="18" width="128" height="56" rx="10" fill="#F6F7F9" stroke="#D5D9E2"/>
+                    <text x="26" y="42" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#0F1115">Field Intake</text>
+                    <text x="26" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#7C8494">Logged once</text>
                     <rect x="176" y="77" width="128" height="56" rx="10" fill="#FFFFFF" stroke="#7A2432" stroke-width="1.4"/>
                     <text x="190" y="101" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#7A2432">Rules &amp; Check</text>
-                    <text x="190" y="119" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#5F5953">Catches typos</text>
-                    <rect x="278" y="136" width="130" height="56" rx="10" fill="#FBF4F5" stroke="#E8CFD3"/>
-                    <text x="292" y="160" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#1A1817">Human Sign-Off</text>
+                    <text x="190" y="119" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#525866">Catches typos</text>
+                    <rect x="278" y="136" width="130" height="56" rx="10" fill="#F6F7F9" stroke="#D5D9E2"/>
+                    <text x="292" y="160" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#0F1115">Human Sign-Off</text>
                     <text x="292" y="178" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#7A2432">Drafts wait for you</text>
                   </svg>
                 </div>
