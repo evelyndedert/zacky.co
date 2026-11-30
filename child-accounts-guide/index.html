@@ -3,27 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Child Investment Accounts (2026): Quick Family Guide · Kara Dedert</title>
-  <meta name="description" content="Over 90% of parents still haven't claimed the new child investment accounts. Here is the simple bullet-point breakdown, December deadlines, official .gov links, and a 2-page PDF you can drop into Claude or ChatGPT.">
-  <meta property="og:title" content="Child Investment Accounts (2026): Quick Family Guide">
-  <meta property="og:description" content="Simple bullet-point breakdown of all 6 free options, December deadlines, official .gov links, and a 2-page PDF helper for Claude or ChatGPT.">
+  <title>Wait, Did You Claim Your Kids' New Investment Accounts Yet? · Kara Dedert</title>
+  <meta name="description" content="Over 90% of parents still haven't claimed the new child investment accounts. Here is the simple breakdown, December deadlines, official .gov links, and a 2-page PDF helper for Claude or ChatGPT.">
+  <meta property="og:title" content="Wait, Did You Claim Your Kids' New Investment Accounts Yet?">
+  <meta property="og:description" content="Over 90% of parents still haven't claimed theirs. Simple breakdown of all 6 free options, December deadlines, official .gov links, and a 2-page PDF helper for Claude or ChatGPT.">
   <meta property="og:type" content="article">
   <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #FFFFFF;
-      --ink: #222222;
-      --muted: #5C5C5C;
-      --light-ink: #888888;
+      --ink: #1D1D1D;
+      --body: #2A2A2A;
+      --muted: #6B6B6B;
+      --light: #949494;
       --accent: #7A2432;
       --accent-dark: #5E1B26;
       --accent-soft: #FBF5F6;
       --accent-border: #E8CFD3;
+      --line: #EBEBEB;
       --subtle: #F7F7F7;
-      --line: #E6E6E6;
       --sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       --serif: 'Lora', Georgia, Cambria, serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -34,10 +35,10 @@
     body {
       margin: 0;
       background: var(--bg);
-      color: var(--ink);
+      color: var(--body);
       font-family: var(--serif);
-      font-size: 17.5px;
-      line-height: 1.65;
+      font-size: 18.5px;
+      line-height: 1.76;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
@@ -50,63 +51,215 @@
     }
     a:hover { color: var(--accent-dark); }
 
-    .masthead { background: #FFFFFF; }
-    .masthead-inner {
-      max-width: 720px;
+    /* Quiet newsletter top strip */
+    .pub-bar {
+      max-width: 680px;
       margin: 0 auto;
-      padding: 16px 22px;
+      padding: 22px 24px 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      font-family: var(--sans);
+      font-size: 13px;
+    }
+    .pub-brand {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    .pub-brand:hover { color: var(--accent); }
+    .pub-pdf-link {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .pub-pdf-link:hover { text-decoration: underline; }
+
+    /* Article container */
+    .article {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 24px 84px;
+    }
+
+    /* Post Header (Substack-style) */
+    .post-header {
+      margin-bottom: 32px;
+      padding-bottom: 24px;
       border-bottom: 1px solid var(--line);
     }
-    .author-top {
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(30px, 5vw, 40px);
+      line-height: 1.18;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    .post-subtitle {
+      font-family: var(--sans);
+      font-size: 18px;
+      line-height: 1.48;
+      color: var(--muted);
+      font-weight: 400;
+      margin: 0 0 24px;
+    }
+    .byline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .byline-left {
       display: flex;
       align-items: center;
       gap: 12px;
-      text-decoration: none;
-      color: var(--ink);
     }
-    .author-top img {
-      width: 40px;
-      height: 40px;
+    .byline img {
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       object-fit: cover;
-      object-position: center 25%;
-    }
-    .author-meta {
-      font-family: var(--sans);
-      line-height: 1.25;
-    }
-    .author-meta strong {
+      object-position: center 22%;
       display: block;
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--ink);
     }
-    .author-meta span {
+    .byline-meta {
+      font-family: var(--sans);
+      line-height: 1.3;
+    }
+    .byline-name {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .byline-name:hover { color: var(--accent); }
+    .byline-date {
       font-size: 13px;
       color: var(--muted);
     }
+    .share-pill {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #FFFFFF;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: border-color 140ms ease, color 140ms ease;
+    }
+    .share-pill:hover { border-color: var(--accent); color: var(--accent); }
+    .share-pill.copied { border-color: #236B48; color: #236B48; }
 
+    /* Prose & Lists */
+    .post-body p {
+      margin: 0 0 20px;
+    }
+    .post-body h2 {
+      font-family: var(--sans);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      margin: 36px 0 12px;
+    }
+    .post-body ul {
+      margin: 0 0 22px;
+      padding-left: 22px;
+    }
+    .post-body li {
+      margin-bottom: 12px;
+    }
+    .post-body li strong {
+      color: var(--ink);
+    }
+    .post-body code {
+      font-family: var(--mono);
+      font-size: 0.85em;
+      background: var(--subtle);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 2px 6px;
+      color: var(--ink);
+    }
+
+    .divider {
+      border: 0;
+      text-align: center;
+      margin: 34px 0;
+      color: var(--light);
+      font-size: 16px;
+      letter-spacing: 0.5em;
+    }
+    .divider::before { content: "···"; }
+
+    /* Native-style File Download Card */
+    .file-card {
+      margin: 26px 0 34px;
+      padding: 18px 20px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .file-info {
+      font-family: var(--sans);
+      min-width: 0;
+      flex: 1 1 260px;
+    }
+    .file-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 3px;
+    }
+    .file-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .file-sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .file-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
     .btn {
       appearance: none;
       border: 1px solid transparent;
-      border-radius: 6px;
+      border-radius: 7px;
       font-family: var(--sans);
       font-weight: 600;
-      font-size: 14px;
-      line-height: 1;
-      padding: 11px 16px;
+      font-size: 13.5px;
+      padding: 10px 16px;
       cursor: pointer;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      white-space: nowrap;
-      transition: background 140ms ease;
+      transition: background 140ms ease, border-color 140ms ease;
     }
     .btn-primary {
       background: var(--accent);
@@ -116,138 +269,64 @@
       background: var(--accent-dark);
       color: #FFFFFF;
     }
-    .btn-sm { padding: 9px 14px; font-size: 13px; }
-
-    .page {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 36px 22px 72px;
-    }
-
-    h1, h2 {
-      font-family: var(--sans);
-      color: var(--ink);
-      margin: 0;
-      letter-spacing: -0.02em;
-    }
-    h1 {
-      font-size: clamp(27px, 4.4vw, 36px);
-      line-height: 1.15;
-      font-weight: 800;
-      margin-bottom: 14px;
-    }
-    .intro {
-      margin: 0 0 26px;
-      color: var(--ink);
-    }
-    .intro p { margin: 0 0 14px; }
-
-    h2 {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--accent);
-      margin: 28px 0 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    ul.clean-list {
-      margin: 0 0 10px;
-      padding-left: 20px;
-    }
-    ul.clean-list li {
-      margin-bottom: 10px;
-    }
-    ul.clean-list strong {
-      font-family: var(--sans);
-      font-size: 15.5px;
-      color: var(--ink);
-    }
-
-    .ai-box {
-      margin: 30px 0 34px;
-      padding: 20px 22px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      border-radius: 10px;
-    }
-    .ai-box h2 {
-      margin: 0 0 8px;
-      padding: 0;
-      border: 0;
-      font-size: 17px;
-      color: var(--accent);
-    }
-    .ai-box p {
-      margin: 0 0 14px;
-      font-size: 16px;
-      line-height: 1.55;
-    }
-    .ai-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-    .copy-pill {
-      appearance: none;
-      border: 1px solid var(--accent-border);
+    .btn-ghost {
       background: #FFFFFF;
+      border-color: var(--accent-border);
       color: var(--ink);
-      font-family: var(--sans);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 10px 14px;
-      border-radius: 6px;
-      cursor: pointer;
     }
-    .copy-pill:hover { border-color: var(--accent); color: var(--accent); }
-    .copy-pill.copied { background: #236B48; border-color: #236B48; color: #FFFFFF; }
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-ghost.copied {
+      background: #236B48;
+      border-color: #236B48;
+      color: #FFFFFF;
+    }
 
-    .zacky-ad {
-      margin: 34px 0 28px;
-      padding: 20px 22px;
-      background: var(--subtle);
-      border: 1px solid var(--line);
-      border-radius: 10px;
+    /* Author footer box */
+    .author-footer {
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
       display: grid;
-      grid-template-columns: 84px minmax(0, 1fr);
+      grid-template-columns: 72px minmax(0, 1fr);
       gap: 18px;
-      align-items: center;
+      align-items: start;
     }
-    .zacky-ad-photo {
-      width: 84px;
-      height: 92px;
-      border-radius: 8px;
+    .author-footer img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
       object-fit: cover;
       object-position: center 22%;
       display: block;
     }
-    .zacky-ad-kicker {
+    .author-footer-body {
       font-family: var(--sans);
+    }
+    .author-footer-kicker {
       font-size: 11.5px;
       font-weight: 700;
-      letter-spacing: 0.07em;
       text-transform: uppercase;
+      letter-spacing: 0.07em;
       color: var(--accent);
       margin: 0 0 5px;
     }
-    .zacky-ad-copy {
-      font-family: var(--sans);
-      font-size: 14px;
-      line-height: 1.52;
-      color: var(--ink);
+    .author-footer-text {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--body);
       margin: 0 0 12px;
     }
-    .zacky-ad-actions {
+    .author-footer-links {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px 16px;
-      font-family: var(--sans);
+      gap: 10px 18px;
       font-size: 13.5px;
     }
-    .zacky-ad-cta {
+    .author-footer-links a.cta {
       background: var(--accent);
       color: #FFFFFF;
       text-decoration: none;
@@ -255,139 +334,163 @@
       padding: 8px 14px;
       border-radius: 6px;
     }
-    .zacky-ad-cta:hover { background: var(--accent-dark); color: #FFFFFF; }
-    .zacky-reviews-link {
-      font-weight: 600;
+    .author-footer-links a.cta:hover { background: var(--accent-dark); }
+    .author-footer-links a.reviews {
       color: var(--ink);
       text-decoration: none;
+      font-weight: 600;
     }
-    .zacky-reviews-link .rev-text { text-decoration: underline; text-underline-offset: 3px; }
-    .zacky-reviews-link .stars { color: #B7791F; letter-spacing: 1px; margin-right: 3px; }
+    .author-footer-links a.reviews span.stars { color: #B7791F; margin-right: 3px; }
+    .author-footer-links a.reviews span.rev { text-decoration: underline; text-underline-offset: 3px; }
 
-    footer {
-      margin-top: 32px;
-      padding-top: 20px;
+    .legal-note {
+      margin-top: 36px;
+      padding-top: 18px;
       border-top: 1px solid var(--line);
       font-family: var(--sans);
-      font-size: 13px;
-      color: var(--light-ink);
+      font-size: 12.5px;
+      color: var(--light);
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
 
-    @media (max-width: 560px) {
-      body { font-size: 16.5px; }
-      .page { padding: 26px 18px 56px; }
-      .zacky-ad { grid-template-columns: 1fr; }
-      .zacky-ad-photo { width: 70px; height: 70px; }
+    @media (max-width: 580px) {
+      body { font-size: 17px; }
+      .pub-bar { padding: 18px 20px 0; }
+      .article { padding: 26px 20px 64px; }
+      .post-subtitle { font-size: 16.5px; }
+      .author-footer { grid-template-columns: 1fr; gap: 12px; }
+      .author-footer img { width: 58px; height: 58px; }
     }
   </style>
 </head>
 <body>
 
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a class="author-top" href="https://zacky.co">
-        <img src="../images/kara.jpg" alt="Kara Dedert">
-        <div class="author-meta">
-          <strong>Kara Dedert</strong>
-          <span>Grand Rapids, MI · kara@zacky.co</span>
+  <div class="pub-bar">
+    <a class="pub-brand" href="https://zacky.co">Kara Dedert · Zacky</a>
+    <a class="pub-pdf-link" href="child-investment-accounts-helper.pdf" download>Download 2-Page PDF &darr;</a>
+  </div>
+
+  <article class="article">
+    <header class="post-header">
+      <h1>Wait, Did You Claim Your Kids' New Investment Accounts Yet?</h1>
+      <p class="post-subtitle">Over 90% of parents still haven't. Here is what is actually free on the table, the December deadlines, the official links, and a 2-page helper you can drop into Claude or ChatGPT.</p>
+
+      <div class="byline">
+        <div class="byline-left">
+          <img src="../images/kara.jpg" alt="Kara Dedert">
+          <div class="byline-meta">
+            <a class="byline-name" href="https://zacky.co">Kara Dedert</a>
+            <span class="byline-date">Nov 30, 2026 &middot; 3 min read</span>
+          </div>
         </div>
-      </a>
-      <a class="btn btn-primary btn-sm" href="child-investment-accounts-helper.pdf" download>
-        Download 2-Page PDF
-      </a>
-    </div>
-  </header>
+        <button class="share-pill" type="button" id="copy-url">Copy link to share</button>
+      </div>
+    </header>
 
-  <main class="page">
-    <h1>Child Investment Accounts (2026): Quick Family Guide</h1>
+    <div class="post-body">
+      <p>Quick heads-up because I almost missed this for our own house.</p>
 
-    <div class="intro">
-      <p>Over 90% of the 25 million kids who already have $250 sitting in the new child investment accounts (called Trump Accounts) still haven't had a parent log in to claim them. Most of us heard one headline, assumed our kids didn't qualify, and moved on, when there are actually six separate pots of free cash, stock, and employer matches stacked inside the same account.</p>
-      <p>Here is the whole thing in plain English, plus a 2-page PDF at the bottom you can drop into Claude, ChatGPT, or Gemini to check your kids' ages in two minutes.</p>
-    </div>
+      <p>Michael Dell just shared that over 90% of the 25 million kids who already have $250 sitting in the new child investment accounts (called Trump Accounts) still haven't had a parent log in to claim them.</p>
 
-    <h2>Who qualifies right now</h2>
-    <ul class="clean-list">
-      <li><strong>Under 18 all year (born January 1, 2009 or later):</strong> Any child with a valid Social Security Number qualifies in 2026.</li>
-      <li><strong>Born 2008 or earlier:</strong> Aged out of this program. Stick with a Roth IRA (if they earn job income), a 529 plan, or an ABLE account.</li>
-    </ul>
+      <p>Honestly, I get why. Most of us heard one headline ("$1,000 for new babies" or "$250 for certain ZIP codes"), assumed our kids didn't qualify, and went right back to real life. Turns out there isn't just one program. There are actually six different pots of free money and stock tucked inside the same account, and even regular ChatGPT or Grok gets half of it wrong when you ask.</p>
 
-    <h2>What is actually free on the table</h2>
-    <ul class="clean-list">
-      <li><strong>2 free shares of SpaceX stock (about $267 total right now):</strong> Every single child born 2009 or later gets this once a parent claims their account, with <strong>zero income or ZIP code limits</strong>. Share #1 drops in December 2026 (unclaimed accounts get zero), and Share #2 drops after mid-June 2027.</li>
-      <li><strong>$1,000 federal seed:</strong> For U.S. citizen babies born 2025 to 2028. Not automatic: you must check the election box inside <a href="https://trumpaccounts.gov" target="_blank" rel="noopener">TrumpAccounts.gov</a> or on <a href="https://www.irs.gov/forms-pubs/about-form-4547" target="_blank" rel="noopener">IRS Form 4547</a>.</li>
-      <li><strong>$250 from Michael &amp; Susan Dell:</strong> For kids born 2016 to 2024 on a military base or in a ZIP code with a Census median income of $117,300 or less (based on your ZIP code's median, not your personal income).</li>
-      <li><strong>Extra teen SpaceX pool (ages 11 to 17):</strong> For kids in lower-income ZIP codes ($57,000 median or less), foster youth, or military families overseas.</li>
-      <li><strong>State &amp; employer bonuses:</strong> Extra $250 grants are live in a few states (like CT and IN), and 100+ big employers offer up to $2,500/year tax-free if you check your HR portal before December 31.</li>
-    </ul>
+      <p>Here is the whole thing in plain English.</p>
 
-    <h2>Quick deadlines</h2>
-    <ul class="clean-list">
-      <li><strong>Claim this week (December 2026):</strong> SpaceX Share #1 transfers to active accounts in December 2026 (no exact day announced).</li>
-      <li><strong>December 31, 2026 (hard cutoff):</strong> Final day for 2026 employer matches, 2026 annual contributions ($5,000 cap, no April 15 grace period), and the final window for <strong>17-year-olds born in 2009</strong> to open an account or roll one into an ABLE disability account.</li>
-      <li><strong>June 2027:</strong> Elon Musk's personal matching SpaceX share (#2) transfers after his IPO lockup ends.</li>
-      <li><strong>No rush on Dell's $250 or the $1,000 baby seed:</strong> Dell's $250 stays invested with no expiration or clawback, and 2025–2028 parents can still claim the $1,000 seed on Form 4547 with 2026 taxes.</li>
-    </ul>
+      <h2>Who qualifies right now</h2>
+      <ul>
+        <li><strong>Born January 1, 2009 or later:</strong> Any child with a valid Social Security Number who stays under age 18 through December 31, 2026 qualifies.</li>
+        <li><strong>Born 2008 or earlier:</strong> Aged out of this program. Stick with a Roth IRA (if they have job income), a 529 plan, or an ABLE account.</li>
+      </ul>
 
-    <h2>How to claim in 5 minutes (100% free)</h2>
-    <ul class="clean-list">
-      <li><strong>Claim &amp; activate:</strong> Go directly to <a href="https://trumpaccounts.gov" target="_blank" rel="noopener"><strong>TrumpAccounts.gov</strong></a> (or the official Trump Accounts app). Ignore any texts or emails asking for fees to "unlock" money.</li>
-      <li><strong>What you need:</strong> Your ID for parent verification (ID.me) plus each child's exact legal name, birthday, and Social Security Number.</li>
-      <li><strong>Check your ZIP code:</strong> Run the Dell $250 and teen SpaceX ZIP checkers at <a href="https://investamerica.org" target="_blank" rel="noopener"><strong>InvestAmerica.org</strong></a>.</li>
-      <li><strong>Official IRS help:</strong> <a href="https://www.irs.gov/trumpaccounts" target="_blank" rel="noopener"><strong>IRS.gov/trumpaccounts</strong></a> or call <strong>1-866-USA-4547</strong>.</li>
-    </ul>
+      <h2>What is actually free on the table</h2>
+      <ul>
+        <li><strong>2 free shares of SpaceX stock (about $267 total right now):</strong> Every child born 2009 or later gets this once a parent claims their account, with <strong>zero income or ZIP code limits</strong>. Share #1 drops in December 2026 (unclaimed accounts get zero), and Share #2 drops after mid-June 2027.</li>
+        <li><strong>$1,000 federal seed:</strong> For U.S. citizen babies born 2025 to 2028. Not automatic: you have to check the election box inside <a href="https://trumpaccounts.gov" target="_blank" rel="noopener">TrumpAccounts.gov</a> or on <a href="https://www.irs.gov/forms-pubs/about-form-4547" target="_blank" rel="noopener">IRS Form 4547</a>.</li>
+        <li><strong>$250 from Michael &amp; Susan Dell:</strong> For kids born 2016 to 2024 on a military base or in a ZIP code with a Census median income of $117,300 or less (based on your ZIP code's median, not your personal income).</li>
+        <li><strong>Extra teen SpaceX pool (ages 11 to 17):</strong> For kids in lower-income ZIP codes ($57,000 median or less), foster youth, or military families overseas.</li>
+        <li><strong>State &amp; employer bonuses:</strong> Extra $250 grants are live in a few states (like CT and IN), and 100+ big employers offer up to $2,500/year tax-free if you check your HR portal before December 31.</li>
+      </ul>
 
-    <h2>Two quick heads-ups</h2>
-    <ul class="clean-list">
-      <li><strong>Grab the free grants first; pause before adding your own cash.</strong> Money stays locked until age 18 and turns into a Traditional IRA (so growth is taxed later). For your own extra savings, a 529 plan or a working teen's Roth IRA grows tax-free.</li>
-      <li><strong>SSI / disability waiver families:</strong> The account is safe through age 17, then counts toward SSI's $2,000 asset limit starting <strong>January 1 of the year your child turns 18</strong>. Federal law gives a one-time tax-free rollover into an <strong>ABLE account</strong> (like MiABLE) <strong>only during the calendar year they turn 17</strong>, so pause before claiming late in a teen's 17th year.</li>
-    </ul>
+      <h2>Quick deadlines</h2>
+      <ul>
+        <li><strong>Claim this week (December 2026):</strong> SpaceX Share #1 transfers to active accounts in December 2026 (no exact day announced), so don't wait if you want Share #1.</li>
+        <li><strong>December 31, 2026 (hard cutoff):</strong> Final day for 2026 employer matches, 2026 annual contributions ($5,000 cap, no April 15 grace period), and the final window for <strong>17-year-olds born in 2009</strong> to open an account or roll one into an ABLE disability account.</li>
+        <li><strong>June 2027:</strong> Elon Musk's personal matching SpaceX share (#2) transfers after his IPO lockup ends.</li>
+        <li><strong>No rush on Dell's $250 or the $1,000 baby seed:</strong> Dell's $250 stays invested with no expiration or clawback, and 2025 to 2028 parents can still claim the $1,000 seed on Form 4547 with 2026 taxes.</li>
+      </ul>
 
-    <div class="ai-box">
-      <h2>Want Claude, ChatGPT, or Gemini to check your kids for you?</h2>
-      <p>Download the 2-page PDF below, drop it into a new chat in <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a>, <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a>, or <a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a>, and type <code>Help me check my family using this guide.</code> It will ask 3 simple questions (never names or Social Security numbers) and build a one-page checklist for your exact kids' ages and ZIP code.</p>
-      <div class="ai-actions">
-        <a class="btn btn-primary" href="child-investment-accounts-helper.pdf" download>Download 2-Page PDF</a>
-        <button class="copy-pill" type="button" id="copy-line">Copy starter line for Claude / ChatGPT</button>
+      <h2>How to claim in 5 minutes (100% free)</h2>
+      <ul>
+        <li>Go directly to <a href="https://trumpaccounts.gov" target="_blank" rel="noopener"><strong>TrumpAccounts.gov</strong></a> (or the official Trump Accounts app). Ignore any text message or email asking for a fee to "unlock" money.</li>
+        <li>Verify your parent ID (ID.me) and match each child's exact legal name, birthday, and Social Security Number to Social Security records.</li>
+        <li>Click <strong>Claim / Activate</strong> (and check the $1,000 box if you have a 2025 or 2026 baby).</li>
+        <li>Check your ZIP code for the Dell $250 or teen SpaceX pool at <a href="https://investamerica.org" target="_blank" rel="noopener"><strong>InvestAmerica.org</strong></a>.</li>
+        <li>Official IRS guide and helpline: <a href="https://www.irs.gov/trumpaccounts" target="_blank" rel="noopener"><strong>IRS.gov/trumpaccounts</strong></a> or <strong>1-866-USA-4547</strong>.</li>
+      </ul>
+
+      <h2>Two quick heads-ups</h2>
+      <ul>
+        <li><strong>Grab the free grants first; pause before adding your own cash.</strong> Money stays locked until age 18 and turns into a Traditional IRA (so growth is taxed later). For your own extra savings, a 529 plan or a working teen's Roth IRA grows tax-free.</li>
+        <li><strong>SSI / disability waiver families:</strong> The account is safe through age 17, then counts toward SSI's $2,000 limit starting <strong>January 1 of the year your child turns 18</strong>. Federal law gives a one-time tax-free rollover into an <strong>ABLE account</strong> (like MiABLE) <strong>only during the calendar year they turn 17</strong>, so pause before claiming late in a teen's 17th year.</li>
+      </ul>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <h2>Want the easy button for your exact family?</h2>
+      <p>I put all of these verified rules onto one clean 2-page PDF below. You can just print it, or drop it straight into <a href="https://claude.ai" target="_blank" rel="noopener">Claude</a>, <a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a>, or <a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a> and type <code>Help me check my family using this guide.</code></p>
+      <p>It will ask three quick questions (never names or Social Security numbers) and hand you a simple one-page checklist for your kids' exact ages and ZIP code. Five minutes, done, close the laptop and get your evening back.</p>
+
+      <div class="file-card">
+        <div class="file-info">
+          <div class="file-label">Free 2-Page Helper PDF</div>
+          <div class="file-title">child-investment-accounts-helper.pdf</div>
+          <div class="file-sub">Print it as a cheat sheet, or drop it into Claude, ChatGPT, or Gemini.</div>
+        </div>
+        <div class="file-actions">
+          <a class="btn btn-primary" href="child-investment-accounts-helper.pdf" download>Download PDF</a>
+          <button class="btn btn-ghost" type="button" id="copy-line">Copy starter line</button>
+        </div>
       </div>
     </div>
 
-    <aside class="zacky-ad" aria-label="About Zacky">
-      <img class="zacky-ad-photo" src="../images/kara.jpg" alt="Kara Dedert, Founder of Zacky">
-      <div>
-        <p class="zacky-ad-kicker">About Zacky · Grand Rapids, Michigan</p>
-        <p class="zacky-ad-copy"><strong>Kara Dedert</strong> is the founder of <a href="https://zacky.co" target="_blank" rel="noopener">Zacky</a> in Grand Rapids. We help owner-led businesses and nonprofits decide what's actually worth changing, build systems around how they really work, and use AI to pull ahead while keeping their focus on leading the business.</p>
-        <div class="zacky-ad-actions">
-          <a class="zacky-ad-cta" href="https://zacky.co/#conversation" target="_blank" rel="noopener">Work with Zacky &#8599;</a>
-          <a class="zacky-reviews-link" href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <span class="rev-text">Google reviews</span> &#8599;</a>
+    <aside class="author-footer" aria-label="About Kara Dedert and Zacky">
+      <img src="../images/kara.jpg" alt="Kara Dedert">
+      <div class="author-footer-body">
+        <p class="author-footer-kicker">About Zacky · Grand Rapids, Michigan</p>
+        <p class="author-footer-text"><strong>Kara Dedert</strong> is the founder of <a href="https://zacky.co" target="_blank" rel="noopener">Zacky</a> in Grand Rapids. We help owner-led businesses and nonprofits decide what's actually worth changing, build systems around how they really work, and use AI to pull ahead while keeping their focus on leading the business.</p>
+        <div class="author-footer-links">
+          <a class="cta" href="https://zacky.co/#conversation" target="_blank" rel="noopener">Work with Zacky &#8599;</a>
+          <a class="reviews" href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="rev">Google reviews</span> &#8599;</a>
         </div>
       </div>
     </aside>
 
-    <footer>
+    <footer class="legal-note">
       <span>Kara Dedert · <a href="https://zacky.co">zacky.co</a> · <a href="mailto:kara@zacky.co">kara@zacky.co</a></span>
-      <span>Educational guide, not tax, legal, or financial advice.</span>
+      <span>Educational summary only; not tax, legal, or financial advice.</span>
     </footer>
-  </main>
+  </article>
 
   <script>
-    document.getElementById('copy-line').addEventListener('click', function () {
-      var btn = this;
-      var txt = 'Help me check my family using this guide.';
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(txt);
-      }
-      btn.classList.add('copied');
-      btn.textContent = 'Copied!';
-      setTimeout(function () {
-        btn.classList.remove('copied');
-        btn.textContent = 'Copy starter line for Claude / ChatGPT';
-      }, 1800);
-    });
+    function wireCopy(btnId, text, origLabel) {
+      document.getElementById(btnId).addEventListener('click', function () {
+        var btn = this;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text);
+        }
+        btn.classList.add('copied');
+        btn.textContent = 'Copied!';
+        setTimeout(function () {
+          btn.classList.remove('copied');
+          btn.textContent = origLabel;
+        }, 1800);
+      });
+    }
+    wireCopy('copy-line', 'Help me check my family using this guide.', 'Copy starter line');
+    wireCopy('copy-url', 'https://zacky.co/child-accounts-guide/', 'Copy link to share');
   </script>
 </body>
 </html>
