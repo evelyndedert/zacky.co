@@ -36,9 +36,9 @@
       margin: 0;
       background: var(--bg);
       color: var(--body);
-      font-family: var(--serif);
-      font-size: 18.5px;
-      line-height: 1.76;
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.56;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
@@ -93,21 +93,21 @@
       border-bottom: 1px solid var(--line);
     }
     h1 {
-      font-family: var(--serif);
-      font-size: clamp(30px, 5vw, 40px);
+      font-family: var(--sans);
+      font-size: clamp(26px, 4vw, 33px);
       line-height: 1.18;
       font-weight: 700;
       color: var(--ink);
-      letter-spacing: -0.02em;
-      margin: 0 0 14px;
+      letter-spacing: -0.025em;
+      margin: 0 0 10px;
     }
     .post-subtitle {
       font-family: var(--sans);
-      font-size: 18px;
-      line-height: 1.48;
+      font-size: 15.5px;
+      line-height: 1.5;
       color: var(--muted);
       font-weight: 400;
-      margin: 0 0 24px;
+      margin: 0 0 20px;
     }
     .byline {
       display: flex;
@@ -163,22 +163,22 @@
 
     /* Prose & Lists */
     .post-body p {
-      margin: 0 0 20px;
+      margin: 0 0 14px;
     }
     .post-body h2 {
       font-family: var(--sans);
-      font-size: 19px;
+      font-size: 16.5px;
       font-weight: 700;
       color: var(--ink);
       letter-spacing: -0.015em;
-      margin: 36px 0 12px;
+      margin: 26px 0 9px;
     }
     .post-body ul {
-      margin: 0 0 22px;
-      padding-left: 22px;
+      margin: 0 0 16px;
+      padding-left: 20px;
     }
     .post-body li {
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
     .post-body li strong {
       color: var(--ink);
@@ -357,10 +357,10 @@
     }
 
     @media (max-width: 580px) {
-      body { font-size: 17px; }
+      body { font-size: 15px; }
       .pub-bar { padding: 18px 20px 0; }
       .article { padding: 26px 20px 64px; }
-      .post-subtitle { font-size: 16.5px; }
+      .post-subtitle { font-size: 15px; }
       .author-footer { grid-template-columns: 1fr; gap: 12px; }
       .author-footer img { width: 58px; height: 58px; }
     }
