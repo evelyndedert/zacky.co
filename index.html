@@ -915,6 +915,66 @@
     .field textarea { min-height: 96px; resize: vertical; }
     .status { font-size: 13.5px; color: var(--accent); margin: 0; min-height: 18px; }
 
+    .connect-bar {
+      margin-top: 56px;
+      scroll-margin-top: 96px;
+      padding: 28px 32px;
+      background: #181B22;
+      border: 1px solid #282D38;
+      border-radius: 16px;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.22);
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 820px) { .connect-bar { grid-template-columns: 1fr; padding: 24px 22px; gap: 20px; } }
+    .connect-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #D4A853;
+      margin: 0 0 6px;
+    }
+    .connect-bar h3 { font-size: 24px; margin: 0 0 6px; color: #FFFFFF; }
+    .connect-bar p { margin: 0; font-size: 14.5px; color: #B4BAC7; max-width: 48ch; }
+    .connect-form { display: grid; gap: 10px; }
+    .connect-row {
+      display: flex;
+      gap: 10px;
+      align-items: stretch;
+    }
+    @media (max-width: 520px) { .connect-row { flex-direction: column; } }
+    .connect-row input[type="email"] {
+      flex: 1;
+      min-width: 0;
+      padding: 12px 14px;
+      border: 1px solid #343B49;
+      border-radius: 8px;
+      background: #111317;
+      font-family: var(--sans);
+      font-size: 15px;
+      color: #FFFFFF;
+    }
+    .connect-row input[type="email"]::placeholder { color: #7C8494; }
+    .connect-row input[type="email"]:focus {
+      border-color: #D4A853;
+      outline: none;
+    }
+    .connect-status { font-size: 13.5px; color: #D4A853; margin: 0; min-height: 18px; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
     footer {
       margin-top: 64px;
       padding-top: 22px;
@@ -1338,9 +1398,28 @@
           </div>
         </div>
 
+        <div class="connect-bar" id="connect" aria-labelledby="connect-title">
+          <div>
+            <p class="connect-kicker">Zacky Connect</p>
+            <h3 id="connect-title">Occasional notes from the ground.</h3>
+            <p>Practical operations and AI reflections for business owners and organizational leaders. No hype, no weekly spam.</p>
+          </div>
+          <form class="connect-form" id="connect-form" name="zacky-connect" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="zacky-connect">
+            <p class="sr-only"><label>Leave blank: <input name="bot-field"></label></p>
+            <div class="connect-row">
+              <label class="sr-only" for="connect-email">Email address</label>
+              <input id="connect-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required>
+              <button class="btn-primary" type="submit" id="connect-btn" style="white-space:nowrap;justify-content:center;">Subscribe</button>
+            </div>
+            <p class="connect-status" id="connect-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
         <footer>
           <span>&copy; 2026 Zacky · Grand Rapids, MI</span>
           <div class="foot-links">
+            <a href="#connect">Zacky Connect</a>
             <a href="https://g.page/r/CXTc-I_f2L7eECE" target="_blank" rel="noopener">Google reviews &#8599;</a>
             <a href="/michigan-health-guide/">Michigan Parent Guide</a>
             <a href="mailto:kara@zacky.co">kara@zacky.co</a>
@@ -1368,6 +1447,28 @@
           if (!r.ok) { throw new Error('form POST failed: ' + r.status); }
           status.textContent = 'Got it. I\u2019ll be in touch soon.';
           Array.prototype.forEach.call(form.querySelectorAll('input,textarea'), function (el) { el.disabled = true; });
+        })
+        .catch(function () {
+          status.textContent = 'Something went wrong. Try again, or email kara@zacky.co.';
+          btn.disabled = false;
+        });
+    });
+
+    // Zacky Connect form: post to Netlify Forms ("zacky-connect").
+    document.getElementById('connect-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      var form = event.target, btn = document.getElementById('connect-btn'), status = document.getElementById('connect-status');
+      btn.disabled = true;
+      status.textContent = 'Subscribing\u2026';
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then(function (r) {
+          if (!r.ok) { throw new Error('form POST failed: ' + r.status); }
+          status.textContent = 'You\u2019re on the list. Look for the next Zacky Connect note in your inbox.';
+          Array.prototype.forEach.call(form.querySelectorAll('input'), function (el) { el.disabled = true; });
         })
         .catch(function () {
           status.textContent = 'Something went wrong. Try again, or email kara@zacky.co.';
